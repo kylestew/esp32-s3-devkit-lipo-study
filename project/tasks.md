@@ -1,7 +1,7 @@
 # Tasks
 
 ## Up next
-T-002 has completed both headers. The next group is the manual reset switch and enable timing circuit.
+T-002 has completed both headers and the manual reset circuit. The next suggested group is boot control.
 
 ## All tasks
 

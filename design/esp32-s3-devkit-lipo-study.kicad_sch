@@ -5,6 +5,465 @@
 	(uuid "31077dbc-7013-409c-99fe-cb409098a596")
 	(paper "A3")
 	(lib_symbols
+	(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Switch:SW_Push"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "SW"
+			(at 1.27 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 -1.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "switch normally-open pushbutton push-button"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SW_Push_0_1"
+			(circle
+				(center -2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 		(symbol "Connector_Generic:Conn_01x22"
 			(pin_names
 				(offset 1.016)
@@ -4610,7 +5069,22 @@
 			)
 		)
 	)
-	(sheet_instances
+	(symbol (lib_id "Device:R") (at 256.54 88.9 90) (unit 1) (uuid "932c502a-2e07-4771-9298-ad82dbadde9c")(property "Reference" "R14" (at 256.54 84.7 0) (effects (font (size 1 1))))(property "Value" "10k" (at 256.54 86.7 0) (effects (font (size 1 1))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 256.54 88.9 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "R14") (unit 1)))))
+(symbol (lib_id "Device:C") (at 267.97 106.68 0) (unit 1) (uuid "e3553bd5-2819-47ba-b9dd-907feb00422e")(property "Reference" "C8" (at 261.62 105.41 0) (effects (font (size 1 1))))(property "Value" "1uF" (at 261.62 107.41 0) (effects (font (size 1 1))))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 267.97 106.68 0) (effects (font (size 1 1)) (hide yes)))(property "Specification" "10 V, X5R, ±10%" (at 267.97 106.68 0) (effects (font (size 1 1)) (hide yes))) (instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "C8") (unit 1)))))
+(symbol (lib_id "Switch:SW_Push") (at 237.49 241.3 90) (unit 1) (uuid "6a8f5504-c6b9-45ca-b5d8-3160403f56bc")(property "Reference" "RST1" (at 247.65 240 0) (effects (font (size 1 1))))(property "Value" "YTS-A016-X" (at 247.65 242 0) (effects (font (size 1 1))))(property "Footprint" "" (at 237.49 241.3 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "RST1") (unit 1)))))
+(symbol (lib_id "power:+3.3V") (at 245.11 88.9 0) (unit 1) (uuid "fa34ed88-74ce-4757-8c6c-a68b1fe3134a")(property "Reference" "#PWR081" (at 245.11 58.900000000000006 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "+3.3V" (at 245.11 85.09 0) (effects (font (size 1 1))))(property "Footprint" "" (at 245.11 88.9 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "#PWR081") (unit 1)))))
+(symbol (lib_id "power:GND") (at 267.97 116.84 0) (unit 1) (uuid "72f7a80f-4b50-4451-b324-d2181cb9dd45")(property "Reference" "#PWR082" (at 267.97 86.84 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "GND" (at 267.97 120.65 0) (effects (font (size 1 1))))(property "Footprint" "" (at 267.97 116.84 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "#PWR082") (unit 1)))))
+(symbol (lib_id "power:GND") (at 237.49 251.46 0) (unit 1) (uuid "b9c3cbda-fe59-4db8-8b90-05eb29e878ac")(property "Reference" "#PWR083" (at 237.49 221.46 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "GND" (at 237.49 255.27 0) (effects (font (size 1 1))))(property "Footprint" "" (at 237.49 251.46 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "#PWR083") (unit 1)))))
+(wire (pts (xy 245.1100 88.9000) (xy 252.7300 88.9000)) (stroke (width 0) (type default)) (uuid "0a46b4be-089a-4520-b241-11a36b60671c"))
+(wire (pts (xy 260.3500 88.9000) (xy 267.9700 88.9000)) (stroke (width 0) (type default)) (uuid "43259f10-4a67-443b-85d2-1a203ac8753b"))
+(wire (pts (xy 267.9700 88.9000) (xy 267.9700 102.8700)) (stroke (width 0) (type default)) (uuid "ef31d4a4-7323-4e39-96b1-4da46e3859f8"))
+(wire (pts (xy 267.9700 110.4900) (xy 267.9700 116.8400)) (stroke (width 0) (type default)) (uuid "5f1c695f-0725-4bbf-bd4d-633869927e5a"))
+(wire (pts (xy 237.4900 246.3800) (xy 237.4900 251.4600)) (stroke (width 0) (type default)) (uuid "07620c0d-7ada-4425-89a8-9052ce0bd5ac"))
+(wire (pts (xy 237.4900 236.2200) (xy 237.4900 231.1400)) (stroke (width 0) (type default)) (uuid "bd551338-9145-49c2-bec9-090d8cbe74e0"))
+(wire (pts (xy 237.4900 231.1400) (xy 227.3300 231.1400)) (stroke (width 0) (type default)) (uuid "e4a12561-79d9-4899-8967-42bbb83fc451"))
+(label "ESP_EN" (at 267.9700 88.9000 180) (effects (font (size 1 1)) (justify right bottom)) (uuid "ec2d15ca-5132-4533-b16b-82d36babea2a"))
+(label "ESP_EN" (at 227.3300 231.1400 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "5cc979ec-c91c-4836-b823-1e7765d28b8c"))
+(sheet_instances
 		(path "/"
 			(page "1")
 		)
