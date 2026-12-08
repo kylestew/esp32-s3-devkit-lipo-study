@@ -1,5 +1,6 @@
 # Current handoff
 
-Guided schematic capture is in progress on design/esp32-s3-devkit-lipo-study.kicad_sch. The checked version is 5a027ac-dirty-tree-aea3b39efa35.
-The [U4 capture check](../reviews/evidence/checks/u4-psram.md) confirms the three PSRAM signal labels. S-21 remains not checked for full-design signoff.
-The next step is to snap GPIO37 to its wire end and capture all of EXT2 using the [header guide](../visuals/explanations/2026-12-08-explain-ext2.png). Check both ends of all 22 pins after the user saves.
+The active schematic is design/esp32-s3-devkit-lipo-study.kicad_sch. The checked version is `3acd922-dirty-tree-bdeeb29b82f0`.
+The requested one-off edit completed EXT2 and its U4 signal and ground connections. The [EXT2 check](../reviews/evidence/checks/ext2/check.md) confirms all 22 header pins match Rev B.
+Full schematic signoff remains pending. S-07, S-17 and S-21 remain not checked across the design.
+Guide mode resumes with EXT1 as the suggested next block.

@@ -1,7 +1,7 @@
 # Tasks
 
 ## Up next
-T-002 continues with the complete EXT2 header and its U4 connections.
+T-002 has completed EXT2. The next suggested group is EXT1 and its U4 connections.
 
 ## All tasks
 
