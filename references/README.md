@@ -1,0 +1,7 @@
+# Olimex Rev B reference
+The local hardware files come from [Olimex commit 98e62ae2](https://github.com/OLIMEX/ESP32-S3-DevKit-LiPo/tree/98e62ae2b9b1e52448ec585089730defb45ba869). Preserve these originals for comparison.
+- [Published schematic PDF](olimex/HARDWARE/ESP32-S3-DevKit-LiPo_Rev_B/ESP32-S3-DevKit-LiPo_Rev_B.pdf)
+- [Legacy KiCad schematic](olimex/HARDWARE/ESP32-S3-DevKit-LiPo_Rev_B/ESP32-S3-DevKit-LiPo_Rev_B.sch) and [published netlist](olimex/HARDWARE/ESP32-S3-DevKit-LiPo_Rev_B/ESP32-S3-DevKit-LiPo_Rev_B.net)
+- [Bill of materials](olimex/HARDWARE/ESP32-S3-DevKit-LiPo_Rev_B/ESP32-S3-DevKit-LiPo_Rev_B-BOM.pdf)
+- [Routed PCB](olimex/HARDWARE/ESP32-S3-DevKit-LiPo_Rev_B/ESP32-S3-DevKit-LiPo_Rev_B.kicad_pcb)
+- [Olimex attribution and hardware licence](olimex/README.md#licenses)

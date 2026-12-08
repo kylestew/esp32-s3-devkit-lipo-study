@@ -1,0 +1,52 @@
+# --- KiCad transient files (never source) ---
+# Editor lock files (KiCad 7+)
+
+*.lck
+# Autosave files
+_autosave-*
+# KiCad local project state (window layout, last-used settings). Safe to regenerate.
+*.kicad_prl
+# Footprint info cache
+fp-info-cache
+# KiCad's own rolling backup zips, and the AI's pre-edit copies: both are local safety nets,
+# not records. git history is the restore point.
+*-backups/
+design/backups/*
+!design/backups/.gitkeep
+# KiCad 10 local history (contains its own nested .git)
+.history/
+# Legacy / temporary
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*~
+\#auto_saved_files#
+*.000
+
+# --- Simulation scratch ---
+simulations/**/*.raw
+simulations/**/*.log
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Python / tooling caches ---
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Kept on purpose (do NOT ignore): design/*.kicad_*, project/, references/, reviews/,
+# visuals/, manufacturing/
+# Raw simulation waveforms (large; regenerate from the run script)
+simulations/**/results/*
+!simulations/**/results/*.png
+!simulations/**/results/*.svg
+!simulations/**/results/summary.md
