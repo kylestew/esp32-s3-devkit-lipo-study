@@ -1,0 +1,683 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-08T11:14:24",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.3",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/31077dbc-7013-409c-99fe-cb409098a596",
+            "violations": [
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 3 [EN, Input, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 0.6604
+                            },
+                            "uuid": "40a4bae8-edf5-4ed6-9273-2e442d70b26e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 3 [EN, Input, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 0.6604
+                            },
+                            "uuid": "40a4bae8-edf5-4ed6-9273-2e442d70b26e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 27 [IO0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 0.7112
+                            },
+                            "uuid": "3d484c9b-c3b8-494e-aa3f-2a6a3849fa54"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 39 [IO1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 0.7366
+                            },
+                            "uuid": "7028cbd6-f947-4157-8720-9c890d09a91c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 38 [IO2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 0.762
+                            },
+                            "uuid": "5d7cd981-0eba-4642-8461-cb36591817e9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 15 [IO3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 0.7874
+                            },
+                            "uuid": "686b84c2-34ff-418d-96a9-5608108226b6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 4 [IO4, Bidirectional, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 0.8128
+                            },
+                            "uuid": "22843053-5fde-457c-a2d4-cf86bcd07f95"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 5 [IO5, Bidirectional, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 0.8382
+                            },
+                            "uuid": "98770299-0eeb-4cf1-b489-7135cfa5eb4b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 6 [IO6, Bidirectional, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 0.8636
+                            },
+                            "uuid": "4f8dd605-e4b7-468b-adf1-a15e2253e574"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 7 [IO7, Bidirectional, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 0.889
+                            },
+                            "uuid": "797d7252-a379-43da-b3c5-3ceb27322926"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 12 [IO8, Bidirectional, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 0.9144
+                            },
+                            "uuid": "caa68e7d-5a04-4101-bc83-2090aa45b81d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 17 [IO9, Bidirectional, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 0.9398
+                            },
+                            "uuid": "5324e50f-b1ac-44a2-98b4-02466acd47af"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 18 [IO10, Bidirectional, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 0.9652
+                            },
+                            "uuid": "0df42f91-45b1-41fc-bcf6-d3627b34897e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 19 [IO11, Bidirectional, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 0.9906
+                            },
+                            "uuid": "dabc2a0e-f947-48e2-92e9-db3c22c93567"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 20 [IO12, Bidirectional, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 1.016
+                            },
+                            "uuid": "bd5d4eeb-e0ab-419e-9a6b-12e9c5108acf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 21 [IO13, Bidirectional, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 1.0414
+                            },
+                            "uuid": "5f20d03d-5dee-437c-a28d-8f11562208c2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 22 [IO14, Bidirectional, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 1.0668
+                            },
+                            "uuid": "dfb08f58-5235-4fa7-8055-03c13e1556d9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 8 [IO15, Bidirectional, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 1.0922
+                            },
+                            "uuid": "2f0d004d-2954-4689-8c11-ab4174345ca7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 9 [IO16, Bidirectional, Line]",
+                            "pos": {
+                                "x": 2.9591,
+                                "y": 1.1176
+                            },
+                            "uuid": "1193fdbe-1da1-48bf-94ab-a329afe5cfcd"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 2 [3V3, Power input, Line]",
+                            "pos": {
+                                "x": 3.1115,
+                                "y": 0.6096
+                            },
+                            "uuid": "ac2e4ddb-196e-4bec-8201-7e9ff5346021"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 2 [3V3, Power input, Line]",
+                            "pos": {
+                                "x": 3.1115,
+                                "y": 0.6096
+                            },
+                            "uuid": "ac2e4ddb-196e-4bec-8201-7e9ff5346021"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 1 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 3.1115,
+                                "y": 1.1684
+                            },
+                            "uuid": "9a362b1d-a5fb-44f3-9022-d064aec7fe31"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 1 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 3.1115,
+                                "y": 1.1684
+                            },
+                            "uuid": "9a362b1d-a5fb-44f3-9022-d064aec7fe31"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 37 [TXD0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.2639,
+                                "y": 0.6604
+                            },
+                            "uuid": "747c7f8e-229f-4ead-bb3b-876cb270ef2e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 36 [RXD0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.2639,
+                                "y": 0.6858
+                            },
+                            "uuid": "23d7d523-b97d-45f6-833e-e8d4b5678a23"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 10 [IO17, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.2639,
+                                "y": 0.7112
+                            },
+                            "uuid": "1ae0d56e-5c60-430c-8c09-caae1e6a6ab5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 11 [IO18, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.2639,
+                                "y": 0.7366
+                            },
+                            "uuid": "cb4932ba-b380-44d5-8fde-79cfe987bc95"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 13 [USB_D-, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.2639,
+                                "y": 0.762
+                            },
+                            "uuid": "6af4175f-c420-4556-837b-ee3b8527bcb8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 14 [USB_D+, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.2639,
+                                "y": 0.7874
+                            },
+                            "uuid": "78d22fa8-7fee-412a-8def-30fb873cf91f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 23 [IO21, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.2639,
+                                "y": 0.8128
+                            },
+                            "uuid": "6ecaa2f4-34ac-4bc1-b1ac-ed6f7875b5b4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 31 [IO38, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.2639,
+                                "y": 0.9144
+                            },
+                            "uuid": "30955381-3f9f-493e-900b-6198cffdde63"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 32 [IO39, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.2639,
+                                "y": 0.9398
+                            },
+                            "uuid": "2bd3b400-6a68-4f7c-a074-38571ff005a4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 33 [IO40, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.2639,
+                                "y": 0.9652
+                            },
+                            "uuid": "21421f08-8e32-481c-9538-e01ab85b9d0f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 34 [IO41, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.2639,
+                                "y": 0.9906
+                            },
+                            "uuid": "f85ca22e-a615-482c-87e4-ab58501fe685"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 35 [IO42, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.2639,
+                                "y": 1.016
+                            },
+                            "uuid": "328ecdd2-cb6e-4f1f-a82b-74a3d2af2571"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 26 [IO45, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.2639,
+                                "y": 1.0414
+                            },
+                            "uuid": "a2b71e37-70dc-432d-a491-a5f28d6b7079"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 16 [IO46, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.2639,
+                                "y": 1.0668
+                            },
+                            "uuid": "36351857-5fcc-443b-a9a4-47286acd97b3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 24 [IO47, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.2639,
+                                "y": 1.0922
+                            },
+                            "uuid": "c158ea85-baff-4cde-b935-96b4c0713315"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 25 [IO48, Bidirectional, Line]",
+                            "pos": {
+                                "x": 3.2639,
+                                "y": 1.1176
+                            },
+                            "uuid": "5dc7690c-2632-4dba-9933-7ab154c6f646"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'GPIO37'",
+                            "pos": {
+                                "x": 3.428175,
+                                "y": 0.889
+                            },
+                            "uuid": "f16e7a74-5eae-49ea-9ebb-d1e9b0c4a29c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'GPIO35'",
+                            "pos": {
+                                "x": 3.429,
+                                "y": 0.8382
+                            },
+                            "uuid": "51fcba52-754b-4c0f-84cf-25a4adaea6ab"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Label 'GPIO36'",
+                            "pos": {
+                                "x": 3.429,
+                                "y": 0.8636
+                            },
+                            "uuid": "de18efa7-3a0c-4229-b064-491b762874ef"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Unconnected wire endpoint",
+                    "items": [
+                        {
+                            "description": "Horizontal Wire, length 0.1651 mm",
+                            "pos": {
+                                "x": 3.2639,
+                                "y": 0.889
+                            },
+                            "uuid": "61077d27-7bf4-4126-a4f8-f584a0cfa31a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "unconnected_wire_endpoint"
+                }
+            ]
+        }
+    ],
+    "source": "esp32-s3-devkit-lipo-study.kicad_sch"
+}

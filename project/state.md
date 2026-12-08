@@ -1,5 +1,5 @@
 # Current handoff
 
-The workspace is ready for guided schematic capture. The working schematic is blank. The next step is to locate U4 in the Rev B drawing and prepare its module placement guide. See the [reference index](../references/README.md).
-
-The active sheet is design/esp32-s3-devkit-lipo-study.kicad_sch. KiCad read version f229ab4-tree-1aa7fa14ec38 and exported the expected empty netlist. See the [setup check](../reviews/evidence/checks/workspace.md).
+Guided schematic capture is in progress on design/esp32-s3-devkit-lipo-study.kicad_sch. The checked version is 5a027ac-dirty-tree-aea3b39efa35.
+The [U4 capture check](../reviews/evidence/checks/u4-psram.md) confirms the three PSRAM signal labels. S-21 remains not checked for full-design signoff.
+The next step is to snap GPIO37 to its wire end and capture all of EXT2 using the [header guide](../visuals/explanations/2026-12-08-explain-ext2.png). Check both ends of all 22 pins after the user saves.
