@@ -1,6 +1,6 @@
 # Current handoff
 
-The active schematic is design/esp32-s3-devkit-lipo-study.kicad_sch. The checked version is `916b827-dirty-tree-7e0ba0f9ff5a`.
-Manual reset is captured at the published Rev B sheet positions relative to U4. The [reset check](../reviews/evidence/checks/reset/check.md) confirms the six component pins and their captured peers. Both headers passed read-back.
-S-13 and S-21 remain not checked for whole-design signoff. Q-001 tracks the RST1 footprint.
-The [manual boot guide](../visuals/explanations/2026-12-08-explain-manual-boot.png) is ready for entry. R15 and BUT1 remain pending on the working sheet.
+The active schematic is design/esp32-s3-devkit-lipo-study.kicad_sch. The checked version is `3e2d49f-dirty-tree-d5ba84e3ade1`.
+The [manual boot check](../reviews/evidence/checks/boot.md) confirms R15 and BUT1 match Rev B. Both headers and the existing reset circuit retained their connectivity.
+S-21 remains not checked for full-design signoff. Q-001 tracks both switch footprints.
+Guide mode resumes. The next suggested block is the automatic reset and boot transistor circuit.

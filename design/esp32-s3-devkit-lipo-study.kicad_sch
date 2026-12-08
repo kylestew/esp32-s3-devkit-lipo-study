@@ -5084,6 +5084,14 @@
 (wire (pts (xy 237.4900 231.1400) (xy 227.3300 231.1400)) (stroke (width 0) (type default)) (uuid "e4a12561-79d9-4899-8967-42bbb83fc451"))
 (label "ESP_EN" (at 267.9700 88.9000 180) (effects (font (size 1 1)) (justify right bottom)) (uuid "ec2d15ca-5132-4533-b16b-82d36babea2a"))
 (label "ESP_EN" (at 227.3300 231.1400 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "5cc979ec-c91c-4836-b823-1e7765d28b8c"))
+(symbol (lib_id "Device:R") (at 280.67 232.41 0) (unit 1) (uuid "9cb146ca-293e-41ef-bfe3-e8bb4d3a9cc7")(property "Reference" "R15" (at 271.78 231.14 0) (effects (font (size 1 1))))(property "Value" "100R" (at 271.78 233.14 0) (effects (font (size 1 1))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 280.67 232.41 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "R15") (unit 1)))))
+(symbol (lib_id "Switch:SW_Push") (at 280.67 254.00 270) (unit 1) (uuid "d702e7c5-689c-454d-8d97-6df7fbc6955f")(property "Reference" "BUT1" (at 269.24 252.73 0) (effects (font (size 1 1))))(property "Value" "YTS-A016-X" (at 269.24 254.73 0) (effects (font (size 1 1))))(property "Footprint" "" (at 280.67 254.00 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "BUT1") (unit 1)))))
+(wire (pts (xy 264.16 213.36) (xy 280.67 213.36)) (stroke (width 0) (type default)) (uuid "51c6a0bf-792b-494d-ae02-b7e0c7250eba"))
+(wire (pts (xy 280.67 213.36) (xy 280.67 228.60)) (stroke (width 0) (type default)) (uuid "56cdc03b-fa02-4cc5-a9f0-b65121d71e78"))
+(label "GPIO0\\BUT1" (at 264.16 213.36 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "ed66701e-f694-44b1-a708-0face5de34ad"))
+(wire (pts (xy 280.67 236.22) (xy 280.67 248.92)) (stroke (width 0) (type default)) (uuid "14ce379a-ef4b-4076-86a1-3cb8560f98ea"))
+(wire (pts (xy 280.67 259.08) (xy 280.67 266.70)) (stroke (width 0) (type default)) (uuid "49d1fac0-5605-443f-8f84-dc2ce567b3dd"))
+(symbol (lib_id "power:GND") (at 280.67 266.70 0) (unit 1) (uuid "2ac69899-8ab1-4260-b572-edbd7c207155")(property "Reference" "#PWR099" (at 280.67 236.70 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "GND" (at 280.67 270.51 0) (effects (font (size 1 1))))(property "Footprint" "" (at 280.67 266.70 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "#PWR099") (unit 1)))))
 (sheet_instances
 		(path "/"
 			(page "1")
