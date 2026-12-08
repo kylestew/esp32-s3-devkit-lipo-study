@@ -5,3 +5,5 @@ The local hardware files come from [Olimex commit 98e62ae2](https://github.com/O
 - [Bill of materials](olimex/HARDWARE/ESP32-S3-DevKit-LiPo_Rev_B/ESP32-S3-DevKit-LiPo_Rev_B-BOM.pdf)
 - [Routed PCB](olimex/HARDWARE/ESP32-S3-DevKit-LiPo_Rev_B/ESP32-S3-DevKit-LiPo_Rev_B.kicad_pcb)
 - [Olimex attribution and hardware licence](olimex/README.md#licenses)
+
+Espressif describes the GPIO0 pull-up and the GPIO46 condition for entering download mode in its [ESP32-S3 boot mode guide](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/advanced-topics/boot-mode-selection.html). This applies to the U4 manual boot controls.

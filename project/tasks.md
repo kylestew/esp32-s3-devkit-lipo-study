@@ -1,7 +1,7 @@
 # Tasks
 
 ## Up next
-T-002 has completed both headers and the manual reset circuit. The next suggested group is boot control.
+T-002 has completed both headers and the manual reset circuit. The next capture group is R15 and BUT1. Check all four pins after entry.
 
 ## All tasks
 
