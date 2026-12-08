@@ -1,7 +1,7 @@
 # Tasks
 
 ## Up next
-T-002 has completed EXT2. The next suggested group is EXT1 and its U4 connections.
+T-002 has completed both headers. The next group is the manual reset switch and enable timing circuit.
 
 ## All tasks
 

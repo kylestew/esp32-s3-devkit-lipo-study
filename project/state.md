@@ -1,6 +1,5 @@
 # Current handoff
 
-The active schematic is design/esp32-s3-devkit-lipo-study.kicad_sch. The checked version is `3acd922-dirty-tree-bdeeb29b82f0`.
-The requested one-off edit completed EXT2 and its U4 signal and ground connections. The [EXT2 check](../reviews/evidence/checks/ext2/check.md) confirms all 22 header pins match Rev B.
-Full schematic signoff remains pending. S-07, S-17 and S-21 remain not checked across the design.
-Guide mode resumes with EXT1 as the suggested next block.
+The active schematic is design/esp32-s3-devkit-lipo-study.kicad_sch. The checked version is `84763dd-dirty-tree-29e63a6e6274`.
+EXT1 and EXT2 are complete. The [header check](../reviews/evidence/checks/ext1.md) confirms all 44 header pins match the reference. S-07, S-17 and S-21 remain not checked for whole-design signoff.
+Guide mode resumes at the [manual reset circuit](../visuals/explanations/2026-12-08-explain-manual-reset.png). The user can enter R14, C8 and RST1 and save for checking. The RST1 footprint remains open in Q-001.
