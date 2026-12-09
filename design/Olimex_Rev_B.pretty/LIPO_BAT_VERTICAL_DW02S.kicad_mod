@@ -1,0 +1,144 @@
+(footprint "LIPO_BAT_VERTICAL_DW02S"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 2.921 -6.223 180)
+		(layer "F.SilkS")
+		(uuid "503ec322-9135-4b1c-a3cf-4c6fb7a092f3")
+		(effects
+			(font
+				(size 1.016 1.016)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "DW02S"
+		(at 0 0.5588 0)
+		(layer "F.Fab")
+		(uuid "0b4c0a11-9c23-4a61-8031-16e50ecaeb70")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5e98cc19-5caa-4705-88a3-32fe73b20ac6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8388e21e-3b53-4b77-ac2c-7305c697acbe")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.03022 -0.6096)
+		(end 3.01752 -0.6096)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5ffd3994-29f9-4b71-bff6-2d671c5d2884")
+	)
+	(fp_line
+		(start -3.01752 -5.12572)
+		(end -3.01752 -0.63246)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c805fa08-6230-4c30-83c4-be01d1e595f2")
+	)
+	(fp_line
+		(start 3.01752 -5.12572)
+		(end -3.01752 -5.12572)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5f195d18-1b4f-4b36-a8ad-000d52e381dd")
+	)
+	(fp_line
+		(start 3.01752 -0.6096)
+		(end 3.01752 -5.12572)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ae3428ea-7a1b-4db7-acdc-7724a5f00f71")
+	)
+	(fp_text user "1"
+		(at -0.98298 -1.67894 0)
+		(layer "F.SilkS")
+		(uuid "086f3fbb-2046-41f2-88d3-668d3f4d6e59")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.254)
+			)
+		)
+	)
+	(fp_text user "2"
+		(at 1.02108 -1.72974 0)
+		(layer "F.SilkS")
+		(uuid "e445e155-a670-452b-a362-8434ede6dd1f")
+		(effects
+			(font
+				(size 1.1 1.1)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -1.0287 -3.53568)
+		(size 1.4 1.4)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.0508)
+		(uuid "9556ad28-a0c0-41ae-9a2f-f3f85161d19e")
+	)
+	(pad "2" thru_hole circle
+		(at 1.00076 -3.53822)
+		(size 1.4 1.4)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.0508)
+		(uuid "f59a9b32-962f-467e-928b-c00ae7a4ddea")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../references/olimex/HARDWARE/ESP32-S3-DevKit-LiPo_Rev_B/3d/Molex_PicoBlade_530470210.step"
+		(offset
+			(xyz 0 3.5 0)
+		)
+		(scale
+			(xyz 1.5 1.5 1.5)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

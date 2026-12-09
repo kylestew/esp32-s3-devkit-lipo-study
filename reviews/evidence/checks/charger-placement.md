@@ -1,0 +1,5 @@
+# Charger and battery connector placement
+
+The checked schematic version is `7c2c325-dirty-tree-b96b82df8f5c`. U1 and BAT1 use the two symbols copied from the pinned Rev B library at the original sheet coordinates. U1 uses the stock SOT-23-5 footprint. The DW02S footprint was extracted from the referenced board, with rectangular pad 1, circular pad 2 and 0.9 mm drills. The reference nets are VBAT on pad 1 and GND on pad 2.
+
+The saved netlist confirms the previous 65 nets are intact. The five U1 pins and two BAT1 pins are each isolated, as expected for this placement step. S-21 remains open. ERC reported 12 errors and 1 warnings. The [sheet export](../../../visuals/snapshots/2026-12-09-7c2c325-dirty-tree-b96b82df8f5c-sch-esp32-s3-devkit-lipo-study.svg) records the placement. [manifest](../runs/2026-12-09-7c2c325-dirty-tree-b96b82df8f5c-manifest-esp32-s3-devkit-lipo-study.json) [erc](../runs/2026-12-09-7c2c325-dirty-tree-b96b82df8f5c-erc-esp32-s3-devkit-lipo-study.json) [netlist](../runs/2026-12-09-7c2c325-dirty-tree-b96b82df8f5c-netlist-esp32-s3-devkit-lipo-study.xml)

@@ -1,0 +1,233 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-09T16:32:48",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.3",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/31077dbc-7013-409c-99fe-cb409098a596",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR021 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 0.3683,
+                                "y": 2.5908
+                            },
+                            "uuid": "e8c19ca8-e3fc-4fa2-91c9-162408f4f606"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 4 [VCC, Power input, Line]",
+                            "pos": {
+                                "x": 0.4699,
+                                "y": 0.635
+                            },
+                            "uuid": "39cfbabd-fb39-4122-b1ec-1b6202cb13fc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 4 [VCC, Power input, Line]",
+                            "pos": {
+                                "x": 0.4699,
+                                "y": 0.635
+                            },
+                            "uuid": "39cfbabd-fb39-4122-b1ec-1b6202cb13fc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 2 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 0.4699,
+                                "y": 0.7366
+                            },
+                            "uuid": "70d98a54-ed1b-479b-abe6-70c47feaa015"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 2 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 0.4699,
+                                "y": 0.7366
+                            },
+                            "uuid": "70d98a54-ed1b-479b-abe6-70c47feaa015"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 3 [VBAT, Output, Line]",
+                            "pos": {
+                                "x": 0.6731,
+                                "y": 0.635
+                            },
+                            "uuid": "b86815b4-112b-4548-b6c1-a1e5bab454a0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 1 [CHRGb, Open collector, Line]",
+                            "pos": {
+                                "x": 0.6731,
+                                "y": 0.6858
+                            },
+                            "uuid": "b5d45792-b08d-45a0-bc23-5f176f68cab6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 5 [PROG, Input, Line]",
+                            "pos": {
+                                "x": 0.6731,
+                                "y": 0.7366
+                            },
+                            "uuid": "7fa19171-3a40-4748-8617-cdf8e9db2277"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 5 [PROG, Input, Line]",
+                            "pos": {
+                                "x": 0.6731,
+                                "y": 0.7366
+                            },
+                            "uuid": "7fa19171-3a40-4748-8617-cdf8e9db2277"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 3 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 0.9144,
+                                "y": 1.397
+                            },
+                            "uuid": "5d150414-8661-4885-a565-c0f4cd9dfe68"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol BAT1 Pin 1 [~, Passive, Line]",
+                            "pos": {
+                                "x": 0.9525,
+                                "y": 0.7112
+                            },
+                            "uuid": "02c277aa-0e1b-4e87-a348-4d54450310bc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol BAT1 Pin 2 [~, Passive, Line]",
+                            "pos": {
+                                "x": 0.9525,
+                                "y": 0.7366
+                            },
+                            "uuid": "c330a2f8-de16-4ae2-a819-5b86e0f09f4e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'VBAT'",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": -0.3048
+                            },
+                            "uuid": "fc12f255-59d1-4325-bd23-eb2f633a0f78"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                }
+            ]
+        }
+    ],
+    "source": "esp32-s3-devkit-lipo-study.kicad_sch"
+}

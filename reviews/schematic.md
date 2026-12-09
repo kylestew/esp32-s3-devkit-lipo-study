@@ -38,7 +38,7 @@ The latest partial review covers design version `db26abb-dirty-tree-2ac175b41821
 | S-19 | No placeholder values (`?`, `TBD`, `R`, `C`) remain | not checked | |
 | S-20 | Every value traceable to a calculation, datasheet, or decision `D-###` | not checked | |
 | **Electrical rule check** | | | |
-| S-21 | ERC run on current version; all errors resolved; warnings reviewed and justified | not checked | [Cleanup review](evidence/checks/cleanup-review.md). |
+| S-21 | ERC run on current version; all errors resolved; warnings reviewed and justified | not checked | [Charger placement](evidence/checks/charger-placement.md). |
 | **Simulation and calculations** | | | |
 | S-22 | Hand calculations recorded for key values (see `../simulations/` or evidence) | not checked | |
 | S-23 | SPICE simulation of critical blocks, with limitations stated | not checked | |
