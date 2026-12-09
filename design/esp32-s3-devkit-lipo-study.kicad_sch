@@ -5,301 +5,6 @@
 	(uuid "31077dbc-7013-409c-99fe-cb409098a596")
 	(paper "A3")
 	(lib_symbols
-	(symbol "Olimex_Rev_B:P-MOS+DIOD"
-		(pin_names
-			(offset 1.016)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "FET"
-			(at -6.35 -3.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "P-MOS+DIOD"
-			(at -10.16 -6.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "P-MOS+DIOD_0_0"
-			(polyline
-				(pts
-					(xy -4.445 0.2286) (xy 4.4196 0.254) (xy 4.4196 0.0762) (xy -4.4196 0.0762) (xy -4.445 0.0762)
-					(xy -4.445 0.1524) (xy 4.2926 0.1524)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -3.0988 -1.016) (xy 3.0988 -1.016) (xy 3.0988 -1.1938) (xy -3.0734 -1.2192) (xy -3.1242 -1.2192)
-					(xy -3.1242 -1.0414) (xy -3.048 -1.143) (xy 2.9972 -1.1176)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center -2.54 3.3782)
-				(radius 0.1016)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.5146 3.3782) (xy -0.9144 3.3782) (xy -0.9144 4.2926) (xy -0.9144 2.5146) (xy 0.4064 3.3782)
-					(xy -0.889 4.3434)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.0762 1.7018) (xy -0.7112 0.7874) (xy -0.6858 0.8382)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.0254 1.7018) (xy 0.6604 0.7874)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.0254 0.254) (xy -0.0254 1.7272) (xy 2.5146 1.7272)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 0)
-				(radius 4.7752)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0.4318 4.3688) (xy 0.4318 2.4892)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0.4572 3.4036) (xy 2.4892 3.4036)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 2.5146 3.4036)
-				(radius 0.1016)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 2.5146 1.7272)
-				(radius 0.1016)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(text "D"
-				(at -3.429 3.9878 900)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(text "P-MOS"
-				(at 0.0254 -0.381 0)
-				(effects
-					(font
-						(size 0.4064 0.4064)
-					)
-				)
-			)
-			(text "G"
-				(at 1.7272 -2.032 900)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(text "S"
-				(at 1.7526 4.1402 900)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-		)
-		(symbol "P-MOS+DIOD_1_1"
-			(pin input line
-				(at 2.54 -6.35 90)
-				(length 5.08)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 5.08 270)
-				(length 5.08)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -2.54 5.08 270)
-				(length 5.08)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
 		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
@@ -4185,6 +3890,301 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Olimex_Rev_B:P-MOS+DIOD"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FET"
+				(at -6.35 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "P-MOS+DIOD"
+				(at -10.16 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "P-MOS+DIOD_0_0"
+				(polyline
+					(pts
+						(xy -4.445 0.2286) (xy 4.4196 0.254) (xy 4.4196 0.0762) (xy -4.4196 0.0762) (xy -4.445 0.0762)
+						(xy -4.445 0.1524) (xy 4.2926 0.1524)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.0988 -1.016) (xy 3.0988 -1.016) (xy 3.0988 -1.1938) (xy -3.0734 -1.2192) (xy -3.1242 -1.2192)
+						(xy -3.1242 -1.0414) (xy -3.048 -1.143) (xy 2.9972 -1.1176)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.54 3.3782)
+					(radius 0.1016)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.5146 3.3782) (xy -0.9144 3.3782) (xy -0.9144 4.2926) (xy -0.9144 2.5146) (xy 0.4064 3.3782)
+						(xy -0.889 4.3434)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.0762 1.7018) (xy -0.7112 0.7874) (xy -0.6858 0.8382)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.0254 1.7018) (xy 0.6604 0.7874)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.0254 0.254) (xy -0.0254 1.7272) (xy 2.5146 1.7272)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 4.7752)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.4318 4.3688) (xy 0.4318 2.4892)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.4572 3.4036) (xy 2.4892 3.4036)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.5146 3.4036)
+					(radius 0.1016)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.5146 1.7272)
+					(radius 0.1016)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "D"
+					(at -3.429 3.9878 900)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(text "P-MOS"
+					(at 0.0254 -0.381 0)
+					(effects
+						(font
+							(size 0.4064 0.4064)
+						)
+					)
+				)
+				(text "G"
+					(at 1.7272 -2.032 900)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(text "S"
+					(at 1.7526 4.1402 900)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(symbol "P-MOS+DIOD_1_1"
+				(pin input line
+					(at 2.54 -6.35 90)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 5.08 270)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "RF_Module:ESP32-S3-WROOM-1"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -6619,6 +6619,12 @@
 		(color 0 0 0 0)
 		(uuid "f4ce15a6-bc94-4ab3-8190-00676bd5b266")
 	)
+	(junction
+		(at 34.29 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fec3218c-2cb8-4499-b9f1-b5147f1ce997")
+	)
 	(no_connect
 		(at 368.3 213.36)
 		(uuid "15705658-2d5b-4e4d-9994-4a992f54f3f4")
@@ -6707,7 +6713,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 25.4) (xy 34.29 53.34)
+			(xy 34.29 25.4) (xy 34.29 33.02)
 		)
 		(stroke
 			(width 0)
@@ -6967,6 +6973,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 41.91) (xy 105.41 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2222a144-c9ad-4812-82e8-d1a8fca066b6")
+	)
+	(wire
+		(pts
 			(xy 157.48 -1.27) (xy 157.48 2.54)
 		)
 		(stroke
@@ -6994,6 +7010,16 @@
 			(type default)
 		)
 		(uuid "23f62de2-08ea-4e47-9b19-432eeb447930")
+	)
+	(wire
+		(pts
+			(xy 105.41 63.5) (xy 114.3 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "246871ac-95f1-4be9-b627-e2bdf4d9056f")
 	)
 	(wire
 		(pts
@@ -7034,6 +7060,16 @@
 			(type default)
 		)
 		(uuid "25f12421-fc37-4822-8131-902131bb4091")
+	)
+	(wire
+		(pts
+			(xy 34.29 33.02) (xy 34.29 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2691eb09-05ee-4bf2-b84d-29f51286c23c")
 	)
 	(wire
 		(pts
@@ -7454,6 +7490,16 @@
 			(type default)
 		)
 		(uuid "4d1a1838-0194-4bfe-9c6b-ef7f1e921b93")
+	)
+	(wire
+		(pts
+			(xy 105.41 53.34) (xy 105.41 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e5fd137-2958-4bef-ab43-e90fad886995")
 	)
 	(wire
 		(pts
@@ -7977,6 +8023,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 63.5) (xy 100.33 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ebe2ef5-37e6-40b0-b3e1-5af11898ae60")
+	)
+	(wire
+		(pts
 			(xy 82.55 233.68) (xy 49.53 233.68)
 		)
 		(stroke
@@ -8424,6 +8480,16 @@
 			(type default)
 		)
 		(uuid "a9ee55d6-81f4-473d-856b-d02081d3b68c")
+	)
+	(wire
+		(pts
+			(xy 100.33 63.5) (xy 100.33 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9f5689e-1483-43e1-88e5-ba9058f6c267")
 	)
 	(wire
 		(pts
@@ -8894,6 +8960,16 @@
 			(type default)
 		)
 		(uuid "e12de300-89b3-468d-b9ba-c7590ba7561d")
+	)
+	(wire
+		(pts
+			(xy 105.41 33.02) (xy 34.29 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1a9bb60-742f-41e6-83da-b03a13202082")
 	)
 	(wire
 		(pts
@@ -18964,6 +19040,89 @@
 		)
 	)
 	(symbol
+		(lib_id "Olimex_Rev_B:P-MOS+DIOD")
+		(at 102.87 48.26 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d295bf06-698e-47be-98f1-71da9ecf8ae7")
+		(property "Reference" "FET1"
+			(at 104.14 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "WPM2015-3/TR"
+			(at 104.14 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 102.87 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 102.87 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "68b408d9-a0ba-4214-9a0a-ed0e6cc6989d")
+		)
+		(pin "2"
+			(uuid "0fa8a887-7b74-4330-b577-11c490d42ba4")
+		)
+		(pin "3"
+			(uuid "8771d17b-e106-466f-9ee8-6a9bcebab3ba")
+		)
+		(instances
+			(project "esp32-s3-devkit-lipo-study"
+				(path "/31077dbc-7013-409c-99fe-cb409098a596"
+					(reference "FET1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 330.2 119.38 0)
 		(unit 1)
@@ -20048,11 +20207,6 @@
 			)
 		)
 	)
-	(symbol (lib_id "Olimex_Rev_B:P-MOS+DIOD") (at 102.87 48.26 0) (mirror x) (unit 1) (in_bom yes) (on_board yes) (uuid "d295bf06-698e-47be-98f1-71da9ecf8ae7")
-(property "Reference" "FET1" (at 104.14 39.37 0) (effects (font (size 1.524 1.524)) (justify right)))
-(property "Value" "WPM2015-3/TR" (at 104.14 41.91 0) (effects (font (size 1.524 1.524)) (justify right)))
-(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 102.87 48.26 0) (effects (font (size 1.27 1.27)) (hide yes)))
-(pin "1" (uuid "68b408d9-a0ba-4214-9a0a-ed0e6cc6989d"))(pin "2" (uuid "0fa8a887-7b74-4330-b577-11c490d42ba4"))(pin "3" (uuid "8771d17b-e106-466f-9ee8-6a9bcebab3ba"))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "FET1") (unit 1)))))
 	(sheet_instances
 		(path "/"
 			(page "1")
