@@ -5,6 +5,235 @@
 	(uuid "31077dbc-7013-409c-99fe-cb409098a596")
 	(paper "A3")
 	(lib_symbols
+	(symbol "Transistor_BJT:Q_NPN_BEC"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "Q"
+			(at 5.08 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Q_NPN_BEC"
+			(at 5.08 -1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "NPN transistor, base/emitter/collector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=B 2=E 3=C"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "BJT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Q_NPN_BEC_0_1"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy 0.635 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 1.905) (xy 0.635 -1.905)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.27 0)
+				(radius 2.8194)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Q_NPN_BEC_1_1"
+			(polyline
+				(pts
+					(xy 0.635 0.635) (xy 2.54 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 -0.635) (xy 2.54 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "Device:R"
 		(pin_numbers
 			(hide yes)
@@ -5092,6 +5321,24 @@
 (wire (pts (xy 280.67 236.22) (xy 280.67 248.92)) (stroke (width 0) (type default)) (uuid "14ce379a-ef4b-4076-86a1-3cb8560f98ea"))
 (wire (pts (xy 280.67 259.08) (xy 280.67 266.70)) (stroke (width 0) (type default)) (uuid "49d1fac0-5605-443f-8f84-dc2ce567b3dd"))
 (symbol (lib_id "power:GND") (at 280.67 266.70 0) (unit 1) (uuid "2ac69899-8ab1-4260-b572-edbd7c207155")(property "Reference" "#PWR099" (at 280.67 236.70 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "GND" (at 280.67 270.51 0) (effects (font (size 1 1))))(property "Footprint" "" (at 280.67 266.70 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "#PWR099") (unit 1)))))
+(symbol (lib_id "Device:R") (at 96.52 142.24 90) (unit 1) (uuid "c17ad045-d92f-486b-9969-338939725e4b")(property "Reference" "R22" (at 96.52 137.74 0) (effects (font (size 1 1))))(property "Value" "1k" (at 96.52 139.74 0) (effects (font (size 1 1))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 96.52 142.24 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "R22") (unit 1)))))
+(symbol (lib_id "Transistor_BJT:Q_NPN_BEC") (at 110.49 142.24 0) (unit 1) (uuid "d14ec074-d819-46e7-a91f-2034cf189dec")(property "Reference" "T1" (at 119.38 141.24 0) (effects (font (size 1 1))))(property "Value" "BC817-40" (at 119.38 143.24 0) (effects (font (size 1 1))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 110.49 142.24 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "T1") (unit 1)))))
+(wire (pts (xy 80.0100 142.2400) (xy 92.7100 142.2400)) (stroke (width 0) (type default)) (uuid "28ed4997-42d3-4c55-ba05-b503e9c27aaf"))
+(label "DTR#" (at 80.0100 142.2400 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "d41566da-291d-4728-9bea-28653882b951"))
+(wire (pts (xy 100.3300 142.2400) (xy 105.4100 142.2400)) (stroke (width 0) (type default)) (uuid "1529b4d1-629d-49a2-901c-361c431a5c80"))
+(wire (pts (xy 113.0300 137.1600) (xy 125.7300 137.1600)) (stroke (width 0) (type default)) (uuid "1d57e41a-2f9e-43f3-be55-2cf4c53a16b0"))
+(label "ESP_EN" (at 125.7300 137.1600 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "14b2926a-6d70-4772-99df-0b8cdc8ccfba"))
+(wire (pts (xy 113.0300 147.3200) (xy 125.7300 147.3200)) (stroke (width 0) (type default)) (uuid "dbac21aa-346a-4358-a515-efe42c568791"))
+(label "RTS#" (at 125.7300 147.3200 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "c379214b-ae62-453a-b19a-3cfd55ebe539"))
+(symbol (lib_id "Device:R") (at 96.52 160.02 90) (unit 1) (uuid "476e778c-b8da-4caf-a531-3e48516f9b20")(property "Reference" "R23" (at 96.52 155.52 0) (effects (font (size 1 1))))(property "Value" "1k" (at 96.52 157.52 0) (effects (font (size 1 1))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 96.52 160.02 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "R23") (unit 1)))))
+(symbol (lib_id "Transistor_BJT:Q_NPN_BEC") (at 110.49 160.02 0) (mirror x) (unit 1) (uuid "4481bcf7-5ecf-441a-8a9c-1d9f5eb54e35")(property "Reference" "T2" (at 119.38 159.02 0) (effects (font (size 1 1))))(property "Value" "BC817-40" (at 119.38 161.02 0) (effects (font (size 1 1))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 110.49 160.02 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "T2") (unit 1)))))
+(wire (pts (xy 80.0100 160.0200) (xy 92.7100 160.0200)) (stroke (width 0) (type default)) (uuid "430f5f7b-5213-4bef-aa9c-f443a4a1dd81"))
+(label "RTS#" (at 80.0100 160.0200 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "8740a7f1-2012-4d88-bbee-f796c6185f89"))
+(wire (pts (xy 100.3300 160.0200) (xy 105.4100 160.0200)) (stroke (width 0) (type default)) (uuid "73964a81-bdf7-405b-bb89-c1d6359cec27"))
+(wire (pts (xy 113.0300 154.9400) (xy 125.7300 154.9400)) (stroke (width 0) (type default)) (uuid "1f408f8a-f43e-4ae1-977c-7708c9d586b0"))
+(label "DTR#" (at 125.7300 154.9400 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "2ecb28e7-0e8e-457c-a819-197a035b287e"))
+(wire (pts (xy 113.0300 165.1000) (xy 125.7300 165.1000)) (stroke (width 0) (type default)) (uuid "1e46b413-797b-483f-968e-6c92b15105e1"))
+(label "GPIO0\\BUT1" (at 125.7300 165.1000 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "97d81ebd-07c6-4aca-ae53-0fa49e9a55a7"))
 (sheet_instances
 		(path "/"
 			(page "1")

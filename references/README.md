@@ -9,3 +9,5 @@ The local hardware files come from [Olimex commit 98e62ae2](https://github.com/O
 Espressif describes the GPIO0 pull-up and the GPIO46 condition for entering download mode in its [ESP32-S3 boot mode guide](https://docs.espressif.com/projects/esptool/en/latest/esp32s3/advanced-topics/boot-mode-selection.html). This applies to the U4 manual boot controls.
 
 The [Nexperia BC817 series datasheet](https://assets.nexperia.com/documents/data-sheet/BC817_SER.pdf), table 3, confirms base, emitter and collector pin numbering for T1 and T2.
+
+For U3, section 5.3 of the [WCH CH340 datasheet](https://datasheet.lcsc.com/datasheet/pdf/e2f14e51aaa60c793f1f0cbc8a5d5faa.pdf#page=6) explains the 4.7 kΩ link between CH340X pins 5 and 6 for push-pull DTR mode.

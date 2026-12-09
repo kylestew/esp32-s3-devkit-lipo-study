@@ -1,7 +1,7 @@
 # Tasks
 
 ## Up next
-T-002 has completed both headers and the manual reset circuit. The manual boot control is complete. The next capture group is T1, T2, R22 and R23. Check all ten pins before adding U3.
+T-002 has completed both headers and the manual reset circuit. The manual boot control is complete. The automatic programming transistors are complete. Capture U3, C2, R12 and R24 next.
 
 ## All tasks
 
