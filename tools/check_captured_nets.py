@@ -9,7 +9,7 @@ parts = {c.get("ref") for c in tree.findall(".//components/comp")}
 expected, actual = {}, {}
 aliases = {'Net-(R12-Pad2)': '/DTR#', 'Net-(R23-Pad1)': '/RTS#'}
 for block in ref.read_text().split('(net (code ')[1:]:
-    nodes = frozenset((r, "SH" if r == "USB-UART1" and p == "0" else p) for r,p in re.findall(r'\(node \(ref ([\w-]+)\) \(pin ([\w-]+)\)',block) if r in parts)
+    nodes = frozenset((r, "SH" if r in {"USB-UART1", "USB-OTG1"} and p == "0" else "MP" if r == "pUEXT1" and p == "0" else p) for r,p in re.findall(r'\(node \(ref ([\w-]+)\) \(pin ([\w-]+)\)',block) if r in parts)
     if not nodes: continue
     name = re.search(r'\(name ("(?:\\.|[^"])*"|[^)]+)\)',block)[1].strip('"').replace('\\\\','\\')
     expected[nodes] = aliases.get(name,name)
