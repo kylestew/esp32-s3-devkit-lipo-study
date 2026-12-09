@@ -9,7 +9,7 @@ Design version reviewed: _none yet_
 | # | Check | Status | Evidence / finding / reason |
 |---|---|---|---|
 | **Footprints and pin mapping** | | | |
-| P-01 | Every footprint matches the physical part (package, pitch, pad numbering) | not checked | |
+| P-01 | Every footprint matches the physical part (package, pitch, pad numbering) | not checked | [Schematic library parts match the Rev B board](evidence/checks/rev-b-footprints.md). Verify the selected physical parts during layout review. |
 | P-02 | Schematic ↔ PCB sync is clean (no missing/extra footprints or nets) | not checked | |
 | P-03 | Pin 1 orientation consistent between footprint, symbol, and datasheet | not checked | |
 | **Mechanical** | | | |

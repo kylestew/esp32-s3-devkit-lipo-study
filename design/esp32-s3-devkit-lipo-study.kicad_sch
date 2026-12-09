@@ -13835,7 +13835,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS"
 			(at 27.178 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -14300,7 +14300,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:C_0402_5MIL_DWS"
 			(at 75.8952 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -14454,7 +14454,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS"
 			(at 162.56 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -14534,7 +14534,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Olimex_Rev_B:C_0603_5MIL_DWS"
 			(at 35.2552 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -14614,7 +14614,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:MSOP-10_3x3mm_P0.5mm"
+		(property "Footprint" "Olimex_Rev_B:MSOP-10_Pitch-0.5mm_3.00x3.00x1.00mm"
 			(at 91.44 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -14715,7 +14715,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Olimex_Rev_B:SOD-123_1C-2A_KA"
 			(at 54.61 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -14792,7 +14792,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x22_P2.54mm_Vertical"
+		(property "Footprint" "Olimex_Rev_B:HN1x22"
 			(at 87.63 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -15310,7 +15310,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Olimex_Rev_B:SOT23"
 			(at 168.91 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -15466,7 +15466,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS"
 			(at 154.94 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -15543,7 +15543,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:C_0402_5MIL_DWS"
 			(at 255.27 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -16317,7 +16317,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0603_5MIL_DWS"
 			(at 55.88 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -16394,7 +16394,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0603_5MIL_DWS"
 			(at 346.71 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -16847,7 +16847,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS"
 			(at 303.53 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -16924,7 +16924,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0603_5MIL_DWS"
 			(at 340.36 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -17076,7 +17076,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS"
 			(at 231.14 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -17229,7 +17229,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS"
 			(at 63.5 55.118 90)
 			(hide yes)
 			(show_name no)
@@ -17308,7 +17308,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS"
 			(at 132.08 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -17385,7 +17385,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS"
 			(at 109.22 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -17537,7 +17537,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS"
 			(at 252.73 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -17614,7 +17614,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Olimex_Rev_B:A40-00119-A52-12"
+		(property "Footprint" "Olimex_Rev_B:A40-00119-A52-12_UART"
 			(at 31.75 127 0)
 			(hide yes)
 			(show_name no)
@@ -17736,7 +17736,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_SH_BM10B-SRSS-TB_1x10-1MP_P1.00mm_Vertical"
+		(property "Footprint" "Olimex_Rev_B:BM10B-SRSS-TB"
 			(at 166.37 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -17915,7 +17915,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "Olimex_Rev_B:SOT-23-5"
 			(at 57.15 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -18080,7 +18080,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS"
 			(at 274.32 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -18157,7 +18157,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS"
 			(at 110.49 127 0)
 			(hide yes)
 			(show_name no)
@@ -18464,7 +18464,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x22_P2.54mm_Vertical"
+		(property "Footprint" "Olimex_Rev_B:HN1x22"
 			(at 125.73 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -18601,7 +18601,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Olimex_Rev_B:C_0603_5MIL_DWS"
 			(at 234.95 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -18692,7 +18692,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-S3-WROOM-1"
+		(property "Footprint" "Olimex_Rev_B:ESP32-S3-WROOM-1"
 			(at 330.2 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -18888,7 +18888,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0603_5MIL_DWS"
 			(at 60.96 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -19088,7 +19088,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS"
 			(at 154.94 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -19396,7 +19396,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS"
 			(at 162.56 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19473,7 +19473,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Olimex_Rev_B:SOT23"
 			(at 168.91 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -19556,7 +19556,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Olimex_Rev_B:SOT23"
 			(at 102.87 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -19864,7 +19864,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS"
 			(at 132.08 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -19941,7 +19941,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Olimex_Rev_B:C_0603_5MIL_DWS"
 			(at 264.16 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -20029,7 +20029,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "Olimex_Rev_B:LED_0603_Green"
 			(at 248.92 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -20106,7 +20106,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS"
 			(at 71.12 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -20262,7 +20262,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS"
 			(at 132.08 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -20339,7 +20339,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Olimex_Rev_B:SOD-123_1C-2A_KA"
 			(at 354.33 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -20492,7 +20492,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS"
 			(at 132.08 50.80 0)
 			(hide yes)
 			(show_name no)
@@ -20644,7 +20644,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS"
 			(at 132.08 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -20697,15 +20697,15 @@
 	)
 	(embedded_fonts no)
 	(global_label "VBAT" (shape input) (at 88.9 54.61 90) (effects (font (size 1 1)) (justify left)) (uuid "8d44e6b3-899b-43e5-8857-568afddbdf13"))
-	(symbol (lib_id "Device:LED") (at 48.26 53.34 180) (unit 1) (in_bom yes) (on_board yes) (uuid "9dfb97d6-f6c7-44ef-a786-5b082d7f1d3a") (property "Reference" "CHARGING1" (at 48.26000 49.75000 0) (effects (font (size 1.05 1.05))  ))(property "Value" "Yellow" (at 48.26000 56.10000 0) (effects (font (size 1.05 1.05))  ))(property "Footprint" "LED_SMD:LED_0603_1608Metric" (at 48.26000 53.34000 0) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 48.26000 53.34000 0) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "a42436db-11aa-476d-b4d6-28df2f5a3c06"))(pin "2" (uuid "d3e21550-47b9-4ee5-a3ac-bb40be058ae1"))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "CHARGING1") (unit 1)))))
+	(symbol (lib_id "Device:LED") (at 48.26 53.34 180) (unit 1) (in_bom yes) (on_board yes) (uuid "9dfb97d6-f6c7-44ef-a786-5b082d7f1d3a") (property "Reference" "CHARGING1" (at 48.26000 49.75000 0) (effects (font (size 1.05 1.05))  ))(property "Value" "Yellow" (at 48.26000 56.10000 0) (effects (font (size 1.05 1.05))  ))(property "Footprint" "Olimex_Rev_B:LED_0603_Yellow" (at 48.26000 53.34000 0) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 48.26000 53.34000 0) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "a42436db-11aa-476d-b4d6-28df2f5a3c06"))(pin "2" (uuid "d3e21550-47b9-4ee5-a3ac-bb40be058ae1"))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "CHARGING1") (unit 1)))))
 	(wire (pts (xy 34.29 53.34) (xy 44.45 53.34)) (stroke (width 0) (type default)) (uuid "3eb954a3-ad2a-4b09-a315-41c8a2b874a8"))
 	(wire (pts (xy 52.07 53.34) (xy 59.69 53.34)) (stroke (width 0) (type default)) (uuid "1b321669-003a-44ab-9c9a-e7744bef350d"))
-	(symbol (lib_id "Device:R") (at 76.2 73.66 90) (unit 1) (in_bom yes) (on_board yes) (uuid "04628066-7913-4684-a3e1-9982d4cdf055") (property "Reference" "R4" (at 76.20000 70.96000 90) (effects (font (size 1.05 1.05))  ))(property "Value" "10k" (at 76.20000 76.36000 90) (effects (font (size 1.05 1.05))  ))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 76.20000 73.66000 90) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 76.20000 73.66000 90) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "8ef13844-bcd8-431c-abea-7d26f94df3b7"))(pin "2" (uuid "ed2e013a-3dae-40bd-9523-24e72d3e40bd"))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "R4") (unit 1)))))
+	(symbol (lib_id "Device:R") (at 76.2 73.66 90) (unit 1) (in_bom yes) (on_board yes) (uuid "04628066-7913-4684-a3e1-9982d4cdf055") (property "Reference" "R4" (at 76.20000 70.96000 90) (effects (font (size 1.05 1.05))  ))(property "Value" "10k" (at 76.20000 76.36000 90) (effects (font (size 1.05 1.05))  ))(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS" (at 76.20000 73.66000 90) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 76.20000 73.66000 90) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "8ef13844-bcd8-431c-abea-7d26f94df3b7"))(pin "2" (uuid "ed2e013a-3dae-40bd-9523-24e72d3e40bd"))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "R4") (unit 1)))))
 	(wire (pts (xy 67.31 73.66) (xy 72.39 73.66)) (stroke (width 0) (type default)) (uuid "ad7c3c0d-254b-4c79-bc29-0bcb352192fe"))
 	(wire (pts (xy 80.01 73.66) (xy 83.82 73.66)) (stroke (width 0) (type default)) (uuid "1ad986dc-a772-4370-b5b7-76c616a9e8ae"))
 	(wire (pts (xy 83.82 73.66) (xy 83.82 83.82)) (stroke (width 0) (type default)) (uuid "d6bb3721-484c-4bfe-bd22-f236a1b2f53e"))
 	(symbol (lib_id "power:GND") (at 83.82 83.82 0) (unit 1) (in_bom yes) (on_board yes) (uuid "665a7738-6d90-4f4b-b472-543dad6c93fe") (property "Reference" "#PWR801" (at 83.82000 81.12000 0) (effects (font (size 1.05 1.05))  (hide yes)))(property "Value" "GND" (at 83.82000 86.62000 0) (effects (font (size 1.05 1.05))  ))(property "Footprint" "" (at 83.82000 83.82000 0) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 83.82000 83.82000 0) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "502336e5-0a13-4e91-910b-b4a1c3b8e21c"))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "#PWR801") (unit 1)))))
-	(symbol (lib_id "Device:D_Schottky") (at 115.57 46.99 90) (unit 1) (in_bom yes) (on_board yes) (uuid "0ce738bd-3b4c-436d-b084-db18ea955f33") (property "Reference" "D2" (at 120.30000 44.90000 90) (effects (font (size 1.05 1.05))  ))(property "Value" "1N5819S4" (at 120.70000 47.00000 90) (effects (font (size 1.05 1.05))  ))(property "Footprint" "Diode_SMD:D_SOD-123" (at 115.57000 46.99000 90) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 115.57000 46.99000 90) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "74a944c5-a4f6-4b49-a46d-cfd0a8d9012e"))(pin "2" (uuid "07d272a4-ed3f-4004-9226-0d61263ed097"))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "D2") (unit 1)))))
+	(symbol (lib_id "Device:D_Schottky") (at 115.57 46.99 90) (unit 1) (in_bom yes) (on_board yes) (uuid "0ce738bd-3b4c-436d-b084-db18ea955f33") (property "Reference" "D2" (at 120.30000 44.90000 90) (effects (font (size 1.05 1.05))  ))(property "Value" "1N5819S4" (at 120.70000 47.00000 90) (effects (font (size 1.05 1.05))  ))(property "Footprint" "Olimex_Rev_B:SOD-123_1C-2A_KA" (at 115.57000 46.99000 90) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 115.57000 46.99000 90) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "74a944c5-a4f6-4b49-a46d-cfd0a8d9012e"))(pin "2" (uuid "07d272a4-ed3f-4004-9226-0d61263ed097"))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "D2") (unit 1)))))
 	(wire (pts (xy 105.41 33.02) (xy 115.57 33.02)) (stroke (width 0) (type default)) (uuid "99a1fa12-a604-4e20-bc9f-99c080af9bbb"))
 	(wire (pts (xy 115.57 33.02) (xy 115.57 43.18)) (stroke (width 0) (type default)) (uuid "9026b1e8-aa36-4d64-80e4-53d964ece2dd"))
 	(junction (at 105.41 33.02) (diameter 0) (color 0 0 0 0) (uuid "a8400b47-074d-4610-a1a9-af4455cf9539"))
@@ -20713,13 +20713,13 @@
 	(symbol (lib_id "power:PWR_FLAG") (at 115.57 27.94 0) (unit 1) (in_bom yes) (on_board yes) (uuid "9f7110b3-0a0c-41f9-8c1e-3902224c9d11") (property "Reference" "#FLG802" (at 115.57000 25.24000 0) (effects (font (size 1.05 1.05))  (hide yes)))(property "Value" "PWR_FLAG" (at 115.57000 24.84000 0) (effects (font (size 1.05 1.05))  ))(property "Footprint" "" (at 115.57000 27.94000 0) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 115.57000 27.94000 0) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "8e48fcbd-8838-4e80-ad27-53422e872b21"))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "#FLG802") (unit 1)))))
 	(wire (pts (xy 115.57 27.94) (xy 115.57 33.02)) (stroke (width 0) (type default)) (uuid "6310aedd-f961-45fc-b024-a20fefb23da5"))
 	(junction (at 115.57 33.02) (diameter 0) (color 0 0 0 0) (uuid "6173c482-1ba7-4636-a24b-68c241bf0036"))
-	(symbol (lib_id "Device:C") (at 115.57 73.66 0) (unit 1) (in_bom yes) (on_board yes) (uuid "35cdb03d-4740-4db9-81c6-668071e5b342") (property "Reference" "C3" (at 119.30000 76.70000 0) (effects (font (size 1.05 1.05))  ))(property "Value" "22uF" (at 119.90000 78.40000 0) (effects (font (size 1.05 1.05))  ))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 115.57000 73.66000 0) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 115.57000 73.66000 0) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "4265b14b-33f8-4f2c-833b-e1114e3f7795"))(pin "2" (uuid "9972bb52-3b8d-4817-a3e9-8dd5069c8706"))(property "Rev B specification" "22uF/6.3V/20%/X5R/C0603" (at 115.57 73.66 0) (effects (font (size 1 1)) (hide yes)))
+	(symbol (lib_id "Device:C") (at 115.57 73.66 0) (unit 1) (in_bom yes) (on_board yes) (uuid "35cdb03d-4740-4db9-81c6-668071e5b342") (property "Reference" "C3" (at 119.30000 76.70000 0) (effects (font (size 1.05 1.05))  ))(property "Value" "22uF" (at 119.90000 78.40000 0) (effects (font (size 1.05 1.05))  ))(property "Footprint" "Olimex_Rev_B:C_0603_5MIL_DWS" (at 115.57000 73.66000 0) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 115.57000 73.66000 0) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "4265b14b-33f8-4f2c-833b-e1114e3f7795"))(pin "2" (uuid "9972bb52-3b8d-4817-a3e9-8dd5069c8706"))(property "Rev B specification" "22uF/6.3V/20%/X5R/C0603" (at 115.57 73.66 0) (effects (font (size 1 1)) (hide yes)))
 		(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "C3") (unit 1)))))
 	(wire (pts (xy 115.57 63.5) (xy 115.57 69.85)) (stroke (width 0) (type default)) (uuid "1af0ce8d-64d6-4107-87b2-ae6c7946c534"))
 	(junction (at 115.57 63.5) (diameter 0) (color 0 0 0 0) (uuid "0a8c2b56-ee6a-4728-9462-65819880a6f0"))
 	(wire (pts (xy 115.57 77.47) (xy 115.57 83.82)) (stroke (width 0) (type default)) (uuid "bcc96a61-2e26-4f19-92bc-a462e86404b3"))
 	(symbol (lib_id "power:GND") (at 115.57 83.82 0) (unit 1) (in_bom yes) (on_board yes) (uuid "116a89ce-7e1b-4a88-afc6-1ddfc2db3ac5") (property "Reference" "#PWR803" (at 115.57000 81.12000 0) (effects (font (size 1.05 1.05))  (hide yes)))(property "Value" "GND" (at 115.57000 86.62000 0) (effects (font (size 1.05 1.05))  ))(property "Footprint" "" (at 115.57000 83.82000 0) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 115.57000 83.82000 0) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "765d30c9-a83c-4440-b1ee-52e250e1dfbd"))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "#PWR803") (unit 1)))))
-	(symbol (lib_id "Olimex_Rev_B:SY8089AAAC") (at 139.7 73.66 0) (unit 1) (in_bom yes) (on_board yes) (uuid "457f4187-5b25-4f57-b39d-938eb444261a") (property "Reference" "U2" (at 139.70000 66.90000 0) (effects (font (size 1.05 1.05))  ))(property "Value" "SY8089AAAC" (at 139.70000 80.40000 0) (effects (font (size 1.05 1.05))  ))(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 139.70000 73.66000 0) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "https://www.olimex.com/Products/Components/IC/SY8009A/resources/SY8089AAAC.pdf" (at 139.70000 73.66000 0) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "a5bcf849-fc5a-42f9-9601-65eafe3918d6"))(pin "2" (uuid "611829b9-4b49-4f30-a909-315566c7642c"))(pin "3" (uuid "11af1c33-fa16-4c94-a1c4-a7d21e033d82"))(pin "4" (uuid "b84bf184-815a-4078-a2c8-d8bf0b1fa507"))(pin "5" (uuid "e9c8ea7a-89a6-41e7-a650-389d85e58875"))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "U2") (unit 1)))))
+	(symbol (lib_id "Olimex_Rev_B:SY8089AAAC") (at 139.7 73.66 0) (unit 1) (in_bom yes) (on_board yes) (uuid "457f4187-5b25-4f57-b39d-938eb444261a") (property "Reference" "U2" (at 139.70000 66.90000 0) (effects (font (size 1.05 1.05))  ))(property "Value" "SY8089AAAC" (at 139.70000 80.40000 0) (effects (font (size 1.05 1.05))  ))(property "Footprint" "Olimex_Rev_B:SY8089_SOT-23-5" (at 139.70000 73.66000 0) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "https://www.olimex.com/Products/Components/IC/SY8009A/resources/SY8089AAAC.pdf" (at 139.70000 73.66000 0) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "a5bcf849-fc5a-42f9-9601-65eafe3918d6"))(pin "2" (uuid "611829b9-4b49-4f30-a909-315566c7642c"))(pin "3" (uuid "11af1c33-fa16-4c94-a1c4-a7d21e033d82"))(pin "4" (uuid "b84bf184-815a-4078-a2c8-d8bf0b1fa507"))(pin "5" (uuid "e9c8ea7a-89a6-41e7-a650-389d85e58875"))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "U2") (unit 1)))))
 	(wire (pts (xy 115.57 63.5) (xy 123.19 63.5)) (stroke (width 0) (type default)) (uuid "9e25a511-58c9-4f9c-921c-4ce1955f10bf"))
 	(wire (pts (xy 123.19 63.5) (xy 123.19 71.12)) (stroke (width 0) (type default)) (uuid "d4f0f425-f038-461e-92dc-998e71012cb2"))
 	(wire (pts (xy 123.19 71.12) (xy 132.08 71.12)) (stroke (width 0) (type default)) (uuid "ef82ab8a-5374-4f3b-8a78-3c0651dbee91"))
@@ -20734,8 +20734,8 @@
 	(wire (pts (xy 147.32 71.12) (xy 160.02 71.12)) (stroke (width 0) (type default)) (uuid "c2f66fce-f6b6-4152-a31d-278b10cfd1bf"))
 	(wire (pts (xy 170.18 71.12) (xy 180.34 71.12)) (stroke (width 0) (type default)) (uuid "d48cf15c-b116-4336-9570-540f40fe53c5"))
 	(wire (pts (xy 180.34 71.12) (xy 187.96 71.12)) (stroke (width 0) (type default)) (uuid "462857f9-a8b2-4245-b533-1daf0783a725"))
-	(symbol (lib_id "Device:R") (at 163.83 76.2 90) (unit 1) (in_bom yes) (on_board yes) (uuid "b3233bf4-1ad2-4001-883c-d354e372ff3d") (property "Reference" "R10" (at 157.40000 75.10000 90) (effects (font (size 1.05 1.05))  ))(property "Value" "220k" (at 171.50000 75.10000 90) (effects (font (size 1.05 1.05))  ))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 163.83000 76.20000 90) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 163.83000 76.20000 90) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "538bde32-99a2-4893-80a1-6e3cb6aa19a2"))(pin "2" (uuid "0f195b50-f891-4b3e-bfd0-7f7fdaf6f3d6"))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "R10") (unit 1)))))
-	(symbol (lib_id "Device:R") (at 163.83 81.28 90) (unit 1) (in_bom yes) (on_board yes) (uuid "c1897e13-d63c-48d6-893f-9dd0cedc3573") (property "Reference" "R11" (at 157.40000 80.18000 90) (effects (font (size 1.05 1.05))  ))(property "Value" "49.9k" (at 171.50000 80.18000 90) (effects (font (size 1.05 1.05))  ))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 163.83000 81.28000 90) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 163.83000 81.28000 90) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "e6e1a720-abc0-43ea-9dec-cde14d0d5a68"))(pin "2" (uuid "4148405b-1938-4094-aa0f-dfeb7637e26b"))(property "Rev B specification" "49.9k/1%/R0402" (at 163.83 81.28 0) (effects (font (size 1 1)) (hide yes)))
+	(symbol (lib_id "Device:R") (at 163.83 76.2 90) (unit 1) (in_bom yes) (on_board yes) (uuid "b3233bf4-1ad2-4001-883c-d354e372ff3d") (property "Reference" "R10" (at 157.40000 75.10000 90) (effects (font (size 1.05 1.05))  ))(property "Value" "220k" (at 171.50000 75.10000 90) (effects (font (size 1.05 1.05))  ))(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS" (at 163.83000 76.20000 90) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 163.83000 76.20000 90) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "538bde32-99a2-4893-80a1-6e3cb6aa19a2"))(pin "2" (uuid "0f195b50-f891-4b3e-bfd0-7f7fdaf6f3d6"))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "R10") (unit 1)))))
+	(symbol (lib_id "Device:R") (at 163.83 81.28 90) (unit 1) (in_bom yes) (on_board yes) (uuid "c1897e13-d63c-48d6-893f-9dd0cedc3573") (property "Reference" "R11" (at 157.40000 80.18000 90) (effects (font (size 1.05 1.05))  ))(property "Value" "49.9k" (at 171.50000 80.18000 90) (effects (font (size 1.05 1.05))  ))(property "Footprint" "Olimex_Rev_B:R_0402_5MIL_DWS" (at 163.83000 81.28000 90) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 163.83000 81.28000 90) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "e6e1a720-abc0-43ea-9dec-cde14d0d5a68"))(pin "2" (uuid "4148405b-1938-4094-aa0f-dfeb7637e26b"))(property "Rev B specification" "49.9k/1%/R0402" (at 163.83 81.28 0) (effects (font (size 1 1)) (hide yes)))
 		(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "R11") (unit 1)))))
 	(wire (pts (xy 147.32 76.2) (xy 152.4 76.2)) (stroke (width 0) (type default)) (uuid "995643d5-f4bf-4a7d-a323-57de9ddb6376"))
 	(wire (pts (xy 152.4 76.2) (xy 160.02 76.2)) (stroke (width 0) (type default)) (uuid "1b670781-9910-46d8-b835-b073d7e7e9de"))
@@ -20752,11 +20752,11 @@
 	(wire (pts (xy 187.96 66.04) (xy 187.96 71.12)) (stroke (width 0) (type default)) (uuid "c2d3bed1-1158-403d-81e1-91cc474ba844"))
 	(wire (pts (xy 187.96 71.12) (xy 187.96 74.93)) (stroke (width 0) (type default)) (uuid "d351ea5d-57c7-403a-8db4-d87f89844e23"))
 	(junction (at 187.96 71.12) (diameter 0) (color 0 0 0 0) (uuid "c627217c-42b2-46bb-ba5d-9d98ab64e2dc"))
-	(symbol (lib_id "Device:C") (at 187.96 78.74 0) (unit 1) (in_bom yes) (on_board yes) (uuid "e106f5a1-4652-466a-9522-05c499b3a337") (property "Reference" "C5" (at 191.50000 77.70000 0) (effects (font (size 1.05 1.05))  ))(property "Value" "22uF" (at 191.80000 79.60000 0) (effects (font (size 1.05 1.05))  ))(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 187.96000 78.74000 0) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 187.96000 78.74000 0) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "ae40602c-d86f-4417-9e48-56eb05e27162"))(pin "2" (uuid "854a7b8d-bf41-4441-8e26-71ccd7ed684e"))(property "Rev B specification" "22uF/6.3V/20%/X5R/C0603" (at 187.96 78.74 0) (effects (font (size 1 1)) (hide yes)))
+	(symbol (lib_id "Device:C") (at 187.96 78.74 0) (unit 1) (in_bom yes) (on_board yes) (uuid "e106f5a1-4652-466a-9522-05c499b3a337") (property "Reference" "C5" (at 191.50000 77.70000 0) (effects (font (size 1.05 1.05))  ))(property "Value" "22uF" (at 191.80000 79.60000 0) (effects (font (size 1.05 1.05))  ))(property "Footprint" "Olimex_Rev_B:C_0603_5MIL_DWS" (at 187.96000 78.74000 0) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 187.96000 78.74000 0) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "ae40602c-d86f-4417-9e48-56eb05e27162"))(pin "2" (uuid "854a7b8d-bf41-4441-8e26-71ccd7ed684e"))(property "Rev B specification" "22uF/6.3V/20%/X5R/C0603" (at 187.96 78.74 0) (effects (font (size 1 1)) (hide yes)))
 		(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "C5") (unit 1)))))
 	(wire (pts (xy 187.96 82.55) (xy 187.96 83.82)) (stroke (width 0) (type default)) (uuid "f870d96c-5dfb-42b9-a68f-9d525539584a"))
 	(symbol (lib_id "power:GND") (at 187.96 83.82 0) (unit 1) (in_bom yes) (on_board yes) (uuid "29bf78c9-71a5-473c-9be0-39a86e0de475") (property "Reference" "#PWR807" (at 187.96000 81.12000 0) (effects (font (size 1.05 1.05))  (hide yes)))(property "Value" "GND" (at 187.96000 86.62000 0) (effects (font (size 1.05 1.05))  ))(property "Footprint" "" (at 187.96000 83.82000 0) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 187.96000 83.82000 0) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "b9553490-2cab-4af6-ad4e-2dd4a2a0c485"))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "#PWR807") (unit 1)))))
-	(symbol (lib_id "Device:C") (at 142.24 48.26 180) (unit 1) (in_bom yes) (on_board yes) (uuid "ca77097a-39d5-4c3e-8f20-5d942f92076b") (property "Reference" "C4" (at 146.70000 47.30000 0) (effects (font (size 1.05 1.05))  ))(property "Value" "100nF" (at 147.00000 49.30000 0) (effects (font (size 1.05 1.05))  ))(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 142.24000 48.26000 0) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 142.24000 48.26000 0) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "f4fee6f7-5e51-4f49-9bb7-b39d42da92dc"))(pin "2" (uuid "958634e4-253b-4510-bf98-15c9b6902fe8"))(property "Rev B specification" "100nF/10V/10%/X7R/C0402" (at 142.24 48.26 0) (effects (font (size 1 1)) (hide yes)))
+	(symbol (lib_id "Device:C") (at 142.24 48.26 180) (unit 1) (in_bom yes) (on_board yes) (uuid "ca77097a-39d5-4c3e-8f20-5d942f92076b") (property "Reference" "C4" (at 146.70000 47.30000 0) (effects (font (size 1.05 1.05))  ))(property "Value" "100nF" (at 147.00000 49.30000 0) (effects (font (size 1.05 1.05))  ))(property "Footprint" "Olimex_Rev_B:C_0402_5MIL_DWS" (at 142.24000 48.26000 0) (effects (font (size 1.05 1.05))  (hide yes)))(property "Datasheet" "" (at 142.24000 48.26000 0) (effects (font (size 1.05 1.05))  (hide yes))) (pin "1" (uuid "f4fee6f7-5e51-4f49-9bb7-b39d42da92dc"))(pin "2" (uuid "958634e4-253b-4510-bf98-15c9b6902fe8"))(property "Rev B specification" "100nF/10V/10%/X7R/C0402" (at 142.24 48.26 0) (effects (font (size 1 1)) (hide yes)))
 		(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "C4") (unit 1)))))
 	(wire (pts (xy 142.24 39.37) (xy 142.24 44.45)) (stroke (width 0) (type default)) (uuid "96badbb3-f11f-4ddb-98b4-3724366f4d6b"))
 	(wire (pts (xy 142.24 52.07) (xy 142.24 55.88)) (stroke (width 0) (type default)) (uuid "e3373438-eaf4-4904-a97c-f7e60ab8efa3"))

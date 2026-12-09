@@ -1,0 +1,340 @@
+(footprint "LED_0603_Yellow"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "CCCCC")
+	(tags "resistor 0603")
+	(property "Reference" "REF**"
+		(at -0.635 1.27 180)
+		(layer "F.SilkS")
+		(uuid "f770ec3f-b3e3-4572-8817-27cdf999729a")
+		(effects
+			(font
+				(size 0.762 0.762)
+				(thickness 0.1905)
+			)
+		)
+	)
+	(property "Value" "LED_0603_Yellow"
+		(at 0 2.54 180)
+		(layer "F.Fab")
+		(uuid "ac6ef5fb-3395-4322-a9bb-b71e508e4648")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f5bb7f1a-2816-448f-b7f1-3aaa4bbdfbb4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "64c40c66-105c-4066-8eab-d2b1777846be")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.5621 0.4445)
+		(end -1.5621 -0.381)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0d03632a-2f9d-43f9-87c5-41f5966c8425")
+	)
+	(fp_line
+		(start -1.4097 -0.5207)
+		(end -1.5494 -0.3937)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "760af2fd-43d0-4e6b-aa10-501ef5015afa")
+	)
+	(fp_line
+		(start -1.4097 0.5715)
+		(end -1.5621 0.4445)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1d8c02ee-7485-431e-98df-0865641e87fa")
+	)
+	(fp_line
+		(start -1.397 -0.5842)
+		(end -0.381 -0.5842)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8a2cb540-b8bc-4ce1-8eac-efd1a9809343")
+	)
+	(fp_line
+		(start -1.397 -0.4826)
+		(end -1.397 0.5588)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3663f05f-29c5-4321-be82-ba0c72f6464a")
+	)
+	(fp_line
+		(start -0.381 0.635)
+		(end -1.397 0.635)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "71268ec5-d1e1-4672-a7d2-928baa6e656a")
+	)
+	(fp_line
+		(start -0.1778 -0.2456)
+		(end -0.0478 -0.3556)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "17f8195f-9ed3-4e1b-ade3-1a0e46b4a102")
+	)
+	(fp_line
+		(start -0.1 0.11)
+		(end -0.1 -0.11)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "35a34de4-8d89-47aa-a7b0-dd4f03420809")
+	)
+	(fp_line
+		(start -0.0462 -0.3546)
+		(end -0.1262 -0.3446)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3dfa0eaf-d25e-4dbf-abc5-2c2a0533c3e0")
+	)
+	(fp_line
+		(start -0.0462 -0.3546)
+		(end -0.0462 -0.2746)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7389a15f-c499-47dc-b11d-2e5bb23aa04b")
+	)
+	(fp_line
+		(start 0.0292 -0.2246)
+		(end 0.1592 -0.3346)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "052a6fb2-791d-4c96-989f-1c2dfb1caa79")
+	)
+	(fp_line
+		(start 0.09 -0.11)
+		(end -0.01 -0.01)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5bf891a3-536d-416e-ad0f-bf3f0caee161")
+	)
+	(fp_line
+		(start 0.09 0.11)
+		(end -0.02 0.01)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "abfd5885-34b2-4bb9-8f40-841a7c9dbcfa")
+	)
+	(fp_line
+		(start 0.09 0.11)
+		(end 0.09 -0.11)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "947ef28e-74a2-4b9c-9809-e6a004862c73")
+	)
+	(fp_line
+		(start 0.1692 -0.3546)
+		(end 0.0892 -0.3446)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a2260cfa-f622-4f71-a828-2d216084f80b")
+	)
+	(fp_line
+		(start 0.1692 -0.3546)
+		(end 0.1692 -0.2746)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c06f60f8-7339-422a-8d91-c99fd1defc18")
+	)
+	(fp_line
+		(start 0.26 0)
+		(end -0.26 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f8144c6a-8b82-4d69-8b55-3330b9e8cad1")
+	)
+	(fp_line
+		(start -0.2286 0.635)
+		(end -0.2286 0.5334)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Eco1.User")
+		(uuid "5188dad9-8aeb-46cf-a169-bcb8e6bbc5cf")
+	)
+	(fp_line
+		(start -0.2286 0.635)
+		(end -0.127 0.6096)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Eco1.User")
+		(uuid "9064bb3d-5b84-4597-9746-21fef58d8f60")
+	)
+	(fp_line
+		(start -0.0508 0.4064)
+		(end -0.2286 0.635)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Eco1.User")
+		(uuid "24a9ab88-930b-4090-b421-ba944a29d0fc")
+	)
+	(fp_line
+		(start 0.0508 0.635)
+		(end 0.0508 0.5334)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Eco1.User")
+		(uuid "f463e6bc-8a0a-4054-a6dc-c2bfc978aca5")
+	)
+	(fp_line
+		(start 0.0508 0.635)
+		(end 0.1524 0.6096)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Eco1.User")
+		(uuid "e3efde93-bb54-4f8c-9bef-f1cbc0246796")
+	)
+	(fp_line
+		(start 0.2286 0.4064)
+		(end 0.0508 0.635)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Eco1.User")
+		(uuid "73415e39-7ea3-4f97-93f2-fd221dfe0c84")
+	)
+	(fp_line
+		(start 1.397 -0.5842)
+		(end 0.381 -0.5842)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Eco1.User")
+		(uuid "3776ff2d-2f94-4c4a-abf9-735ea2adf6d6")
+	)
+	(fp_line
+		(start 1.397 0.5842)
+		(end 0.381 0.5842)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Eco1.User")
+		(uuid "34c2aae9-ef28-4581-a35e-0617a79268dd")
+	)
+	(fp_line
+		(start 1.397 0.5842)
+		(end 1.397 -0.5842)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "Eco1.User")
+		(uuid "b07933c2-24f1-4832-8689-8548b66b9356")
+	)
+	(pad "1" smd rect
+		(at -0.762 0 180)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0508)
+		(uuid "cc5a5012-cfa6-4478-bb24-1dbab4a8a723")
+	)
+	(pad "2" smd rect
+		(at 0.762 0 180)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0508)
+		(uuid "5e54fda7-91ff-4a3b-9ffb-6d38839de2d4")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../references/olimex/HARDWARE/ESP32-S3-DevKit-LiPo_Rev_B/3d/LED_0603_Y.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

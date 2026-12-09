@@ -1,7 +1,7 @@
 # Tasks
 
 ## Up next
-Review the finished schematic before deciding when to start board layout.
+The user has reviewed the schematic. Board layout awaits the user’s decision to begin.
 
 ## All tasks
 
@@ -12,3 +12,5 @@ Review the finished schematic before deciding when to start board layout.
 | T-003 | Study placement and routing after schematic review and the user's decision to start layout. | blocked |
 
 The [completed capture check](../reviews/evidence/checks/complete-capture.md) records final verification for T-002.
+
+The [footprint audit](../reviews/evidence/checks/rev-b-footprints.md) verifies the library assignments against all populated and optional schematic references on the published board.

@@ -1,4 +1,4 @@
 (fp_lib_table (version 7)
   (lib (name "OLIMEX_Other-FP") (type "KiCad") (uri "${KIPRJMOD}/OLIMEX_Other-FP.pretty") (options "") (descr "Olimex Rev B fiducial"))
-  (lib (name "Olimex_Rev_B") (type "KiCad") (uri "${KIPRJMOD}/Olimex_Rev_B.pretty") (options "") (descr "Olimex Rev B power section"))
+  (lib (name "Olimex_Rev_B") (type "KiCad") (uri "${KIPRJMOD}/Olimex_Rev_B.pretty") (options "") (descr "Footprints from the Olimex ESP32-S3-DevKit-LiPo Rev B board"))
 )

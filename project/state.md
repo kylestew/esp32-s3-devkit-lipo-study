@@ -1,6 +1,6 @@
 # Current handoff
 
-The schematic capture phase is complete. The active sheet is design/esp32-s3-devkit-lipo-study.kicad_sch. The checked version is `2d901f9-dirty-tree-a2be53144308`.
-The [final capture check](../reviews/evidence/checks/complete-capture.md) records all 58 Rev B references, all 71 nets, complete footprint assignments and clean ERC. S-01, S-06 and S-21 pass.
-The power path, charger, regulator and sense dividers are captured. Q-001 through Q-003 are resolved.
-The next step is for the user to review the completed sheet and decide when to begin PCB layout. Hardware operation and board fit remain unverified.
+The user has reviewed the finished schematic. The active design is design/esp32-s3-devkit-lipo-study.kicad_sch, version `237b9d9-dirty-tree-fc366e40a784`.
+The [Rev B footprint audit](../reviews/evidence/checks/rev-b-footprints.md) verifies all 58 references and 287 pads against the pinned board. All 20 assigned footprint definitions are project-local. The 54 model instances resolve.
+All 71 nets match Rev B. ERC has zero errors, warnings and exclusions. S-01, S-06 and S-21 pass.
+The next phase is PCB layout when the user chooses to begin. The mechanical fit of assembled hardware remains unverified.
