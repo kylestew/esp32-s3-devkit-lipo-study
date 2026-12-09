@@ -19,7 +19,7 @@ Design version reviewed: _none yet_
 | S-06 | Symbol pin numbers match the chosen footprint's pad numbers | not checked | |
 | **Power and decoupling** | | | |
 | S-07 | All power pins connected to the correct rail; no floating VCC/GND | not checked | |
-| S-08 | Decoupling per datasheet recommendation on every IC | not checked | |
+| S-08 | Decoupling per datasheet recommendation on every IC | not checked | [U4 capacitor check](evidence/checks/module-caps.md). |
 | S-09 | Power flags / net classes correct; ERC has no power-pin-not-driven errors | not checked | |
 | **Ratings** | | | |
 | S-10 | Supply voltages within each part's absolute max and recommended range | not checked | |
@@ -38,7 +38,7 @@ Design version reviewed: _none yet_
 | S-19 | No placeholder values (`?`, `TBD`, `R`, `C`) remain | not checked | |
 | S-20 | Every value traceable to a calculation, datasheet, or decision `D-###` | not checked | |
 | **Electrical rule check** | | | |
-| S-21 | ERC run on current version; all errors resolved; warnings reviewed and justified | not checked | [Staged sense divider ERC](evidence/checks/sense-dividers.md). |
+| S-21 | ERC run on current version; all errors resolved; warnings reviewed and justified | not checked | [Staged module capacitor ERC](evidence/checks/module-caps.md). |
 | **Simulation and calculations** | | | |
 | S-22 | Hand calculations recorded for key values (see `../simulations/` or evidence) | not checked | |
 | S-23 | SPICE simulation of critical blocks, with limitations stated | not checked | |
