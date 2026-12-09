@@ -5,6 +5,154 @@
 	(uuid "31077dbc-7013-409c-99fe-cb409098a596")
 	(paper "A3")
 	(lib_symbols
+	(symbol "OLIMEX_OTHER:Fiducial"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "FID"
+			(at -1.905 3.175 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "Fiducial"
+			(at -3.81 -4.445 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "OLIMEX_Other-FP:Fiducial1x3"
+			(at 0.254 -5.715 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 0.508 0.508)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -1.27 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "*TEST_PAD40/70/SQUARE* *TESTPAD50/80* *TESPAD28/40* *TESTPAD32/56* *TESTPAD34/60* *TESTPAD311_1* *TESTPAD40/66/SQUARE* *TESTPAD40/66* *TESTPAD* *TESTPAD2* *TESTPAD43/80* *SMD50/40* *TESTPAD50/80* *TESTPAD50/80_SQUARE* *TESTPAD60/110* *TESTPAD311* *SMD80/30* *SMD80/40* *SMD80/50* *TESTPAD80/130* *TESTPAD90/69* *SMD100/40* *TESTPAD100/150* *SMD250/80* *TESTPAD40/OBLONG* *TESTPAD_RPM* *TESTPAD60/90_WITHOUT_MASK*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Fiducial_0_1"
+			(polyline
+				(pts
+					(xy -1.778 -1.778) (xy 1.778 1.778)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0 0)
+				(radius 0.635)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 0 0)
+				(radius 2.54)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.778 -1.778) (xy -1.778 1.778)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Fiducial_1_1"
+			(pin no_connect line
+				(at 0 0 90)
+				(length 0)
+				(name "FID*"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "Fid1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "Device:LED"
 		(pin_numbers
 			(hide yes)
@@ -9146,6 +9294,34 @@
 (text "pUEXT" (at 170.18 152.4 0) (effects (font (size 4.572 4.572) (thickness 0.9144) (italic yes) (color 0 0 194 1)) (justify left bottom)) (uuid "47e7c798-0756-4002-8f32-b5bc88a89cdb"))
 (text "USB to UART" (at 134.62 104.14 0) (effects (font (size 5.08 5.08) (thickness 1.016)  (color 0 0 194 1)) (justify left bottom)) (uuid "667b2fa1-f914-4fdc-8e20-e44384c1fea1"))
 (text "Auto program" (at 74.295 103.505 0) (effects (font (size 1.524 1.524) (thickness 0.3048)  (color 0 0 194 1)) (justify left bottom)) (uuid "e1b1aeb0-9ca3-49d8-8a87-9b253b15ccca"))
+(symbol (lib_id "OLIMEX_OTHER:Fiducial") (at 307.34 177.80 0)
+    (unit 1) (in_bom yes) (on_board yes) (uuid "772b7f19-fb37-4000-b110-807fa9f56cef")
+    (property "Reference" "FID1" (at 304.80 173.99 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "Fiducial" (at 303.53 181.61 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "OLIMEX_Other-FP:Fiducial1x3" (at 307.34 177.80 0) (effects (font (size 1 1)) (hide yes)))
+    (pin "Fid1" (uuid "44bea250-16f0-4512-aee5-5972b458527a"))
+    (instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "FID1") (unit 1)))))
+(symbol (lib_id "OLIMEX_OTHER:Fiducial") (at 307.34 198.12 0)
+    (unit 1) (in_bom yes) (on_board yes) (uuid "6d1ad9c3-ad78-48d2-925f-59faa6a36df0")
+    (property "Reference" "FID2" (at 304.80 194.31 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "Fiducial" (at 303.53 201.93 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "OLIMEX_Other-FP:Fiducial1x3" (at 307.34 198.12 0) (effects (font (size 1 1)) (hide yes)))
+    (pin "Fid1" (uuid "899321cd-4095-454b-8392-4fe39b9d175f"))
+    (instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "FID2") (unit 1)))))
+(symbol (lib_id "OLIMEX_OTHER:Fiducial") (at 307.34 218.44 0)
+    (unit 1) (in_bom yes) (on_board yes) (uuid "c43085cf-edf5-42b6-a272-b816cb1ee382")
+    (property "Reference" "FID3" (at 304.80 214.63 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "Fiducial" (at 303.53 222.25 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "OLIMEX_Other-FP:Fiducial1x3" (at 307.34 218.44 0) (effects (font (size 1 1)) (hide yes)))
+    (pin "Fid1" (uuid "d090994c-3b01-46c3-b140-09c66ed04c43"))
+    (instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "FID3") (unit 1)))))
+(symbol (lib_id "OLIMEX_OTHER:Fiducial") (at 307.34 238.76 0)
+    (unit 1) (in_bom yes) (on_board yes) (uuid "f12f2550-03ea-4ca8-8d3e-e79891ab4c35")
+    (property "Reference" "FID4" (at 304.80 234.95 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "Fiducial" (at 303.53 242.57 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "OLIMEX_Other-FP:Fiducial1x3" (at 307.34 238.76 0) (effects (font (size 1 1)) (hide yes)))
+    (pin "Fid1" (uuid "44167b06-3d5a-47ba-b716-ac2c1a20cbb9"))
+    (instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "FID4") (unit 1)))))
 (sheet_instances
 		(path "/"
 			(page "1")

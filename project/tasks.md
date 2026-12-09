@@ -12,3 +12,5 @@ T-002 has completed both headers and the manual reset circuit. The manual boot c
 | T-003 | Study placement and routing after schematic review and the user's decision to start layout. | blocked |
 
 The Rev B area outlines and headings are in place. The user will arrange existing symbols within them.
+
+T-002 now includes the four Rev B schematic fiducials and their footprint assignment.
