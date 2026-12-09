@@ -1,0 +1,14 @@
+{
+  "version": "483f3b6-dirty-tree-fe38a3fe4dd0",
+  "root": "/Users/kylestewart/Projects/esp32-s3-devkit-lipo-study/design/esp32-s3-devkit-lipo-study.kicad_sch",
+  "inputs": [
+    {
+      "path": "esp32-s3-devkit-lipo-study.kicad_pro",
+      "sha256": "1623efa80fdcea04a1b9b9534652158217044e72a1884f84a0de397d21712492"
+    },
+    {
+      "path": "esp32-s3-devkit-lipo-study.kicad_sch",
+      "sha256": "201848b8e38981fbd95c6fedfda9bca0192402585b422f1ae888280aa042dc60"
+    }
+  ]
+}
