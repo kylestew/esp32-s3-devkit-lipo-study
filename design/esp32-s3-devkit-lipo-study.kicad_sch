@@ -5,920 +5,6 @@
 	(uuid "31077dbc-7013-409c-99fe-cb409098a596")
 	(paper "A3")
 	(lib_symbols
-	(symbol "Olimex_Rev_B:BAT_CON"
-		(pin_names
-			(offset 1.016)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "BAT_CON"
-			(at 0.635 5.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "BAT_CON"
-			(at 0 -5.334 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "BAT_CON_0_0"
-			(rectangle
-				(start -2.0066 4.064)
-				(end 1.9812 -4.0132)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.905 3.9116)
-				(end 1.8796 -3.8608)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.905 1.27) (xy -1.143 1.27)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.905 -1.27) (xy -1.143 -1.27)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.1684 1.5748)
-				(end 0.762 1.016)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.1684 -0.9652)
-				(end 0.762 -1.524)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.0414 1.3716)
-				(end 0.635 1.1684)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -0.9398 -1.143)
-				(end 0.7366 -1.3462)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 0.6858 1.2446)
-				(end -0.9652 1.3462)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 0.7112 1.1176)
-				(end -1.0668 1.4732)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 0.7112 -1.3208)
-				(end -0.9398 -1.2192)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 0.7366 -1.4224)
-				(end -1.0414 -1.0668)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(text "+"
-				(at 0 2.794 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(text "-"
-				(at 0 -2.286 0)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-		)
-		(symbol "BAT_CON_1_1"
-			(pin passive line
-				(at -5.08 1.27 0)
-				(length 2.9972)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -5.08 -1.27 0)
-				(length 2.9972)
-				(name "~"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
-	(symbol "Olimex_Rev_B:BL4054B-42TPRN(SOT23-5)"
-		(pin_names
-			(offset 1.016)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U"
-			(at 0 8.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Value" "BL4054B-42TPRN(SOT23-5)"
-			(at 0 -8.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Footprint" "OLIMEX_IC-FP:SOT-23-5"
-			(at 0 -12.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0.635 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Note" "PB-Free"
-			(at 0 -17.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "BL4054B-42TPRN(SOT23-5)_0_0"
-			(text "VCC=4.5V to 6.5V(at least a 1 μF)"
-				(at -4.953 0 900)
-				(effects
-					(font
-						(size 0.3048 0.3048)
-						(italic yes)
-					)
-				)
-			)
-			(text "VBAT final float voltage to 4.2V"
-				(at 0 3.937 0)
-				(effects
-					(font
-						(size 0.3048 0.3048)
-						(italic yes)
-					)
-				)
-			)
-			(text "R(PROG)=2 to 10kΩ"
-				(at 0 -3.683 0)
-				(effects
-					(font
-						(size 0.3048 0.3048)
-						(italic yes)
-					)
-				)
-			)
-			(text "Charge Current Up to 800mA"
-				(at 4.953 0 900)
-				(effects
-					(font
-						(size 0.3048 0.3048)
-						(italic yes)
-					)
-				)
-			)
-		)
-		(symbol "BL4054B-42TPRN(SOT23-5)_1_0"
-			(polyline
-				(pts
-					(xy -2.3368 1.7018) (xy -1.8796 1.7018)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.3368 1.6764) (xy -1.8796 1.6764)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.1336 2.5146) (xy -2.159 1.8288)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.1082 2.1336) (xy -2.1336 1.7272)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.0828 1.7272) (xy -2.0828 2.4638)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.0574 2.4892) (xy -1.905 2.4892)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.9304 1.8034) (xy -2.0066 1.8034)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.905 2.6162) (xy -2.3368 2.6162) (xy -2.3368 1.7272) (xy -2.3368 1.6764) (xy -2.032 1.6764)
-					(xy -2.032 1.778) (xy -2.2352 1.778) (xy -2.2606 2.54) (xy -1.9304 2.54) (xy -1.9304 2.5146) (xy -1.9304 2.54)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.8796 2.6162) (xy -1.8796 2.5146)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.8796 1.7272) (xy -1.8796 1.8034)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.651 2.3114) (xy -1.8288 2.3114) (xy -1.8288 2.032) (xy -1.6764 2.032) (xy -1.7272 2.2352)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.27 1.778) (xy -1.3716 2.5654) (xy -1.4224 1.778) (xy -1.4478 2.5908) (xy -1.524 1.8288)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -1.2192 1.7018)
-				(end -1.6002 2.6416)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.8636 2.5654) (xy -0.6858 1.905)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.6858 1.8034) (xy -0.8128 1.8288) (xy -0.762 2.5146)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.635 2.5654) (xy -0.635 1.8034)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start -0.5334 1.7018)
-				(end -0.9144 2.6416)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.0762 2.286) (xy 0.0254 1.8288)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.0508 2.2098) (xy -0.0254 2.5908)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.0508 1.8288) (xy -0.0762 1.778)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 1.8288) (xy -0.1016 1.9812)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0.0762 1.8034) (xy 0.1016 2.54)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 0.2032 1.7018)
-				(end -0.1778 2.6416)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0.5842 2.5146) (xy 0.5842 1.7018)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0.7874 2.5654) (xy 0.762 1.8288) (xy 0.635 1.8542) (xy 0.6604 2.54)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 0.889 1.7018)
-				(end 0.508 2.6416)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.3208 2.54) (xy 1.3208 1.8288) (xy 1.4732 1.8542) (xy 1.4478 2.4638)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.4224 2.5146) (xy 1.397 2.5654) (xy 1.4732 2.5654)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.4986 2.4638) (xy 1.4732 2.5654)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 1.6002 1.7018)
-				(end 1.2192 2.6416)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.6764 2.3114) (xy 1.8542 2.3114) (xy 1.8542 2.0066) (xy 1.651 2.0066) (xy 1.7526 2.1844) (xy 1.7526 2.159)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.7018 2.1336) (xy 1.7018 2.2098)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.8542 2.6416) (xy 2.2352 2.6416) (xy 2.2352 1.7272) (xy 1.8542 1.7272) (xy 2.1336 1.7272)
-					(xy 2.1336 2.5908)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.032 1.778) (xy 1.8542 1.778)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.0574 2.5146) (xy 2.0574 1.8034)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.1082 2.5146) (xy 1.8542 2.5146)
-				)
-				(stroke
-					(width 0)
-					(type solid)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(text "BATTERY"
-				(at 0.0508 -1.397 0)
-				(effects
-					(font
-						(size 0.762 0.762)
-					)
-				)
-			)
-			(text "CHARGER"
-				(at 0.1016 -2.5654 0)
-				(effects
-					(font
-						(size 0.762 0.762)
-					)
-				)
-			)
-		)
-		(symbol "BL4054B-42TPRN(SOT23-5)_1_1"
-			(polyline
-				(pts
-					(xy -5.715 6.35) (xy -5.715 -6.35) (xy 5.715 -6.35) (xy 5.715 6.35) (xy -5.715 6.35)
-				)
-				(stroke
-					(width 0.254)
-					(type solid)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(pin open_collector line
-				(at 10.16 0 180)
-				(length 4.4958)
-				(name "CHRGb"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -10.16 -5.08 0)
-				(length 4.4958)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 10.16 5.08 180)
-				(length 4.4958)
-				(name "VBAT"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -10.16 5.08 0)
-				(length 4.4958)
-				(name "VCC"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 10.16 -5.08 180)
-				(length 4.4958)
-				(name "PROG"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
-
 		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
@@ -3890,6 +2976,920 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Olimex_Rev_B:BAT_CON"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "BAT_CON"
+				(at 0.635 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "BAT_CON"
+				(at 0 -5.334 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BAT_CON_0_0"
+				(rectangle
+					(start -2.0066 4.064)
+					(end 1.9812 -4.0132)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.905 3.9116)
+					(end 1.8796 -3.8608)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 1.27) (xy -1.143 1.27)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 -1.27) (xy -1.143 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.1684 1.5748)
+					(end 0.762 1.016)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.1684 -0.9652)
+					(end 0.762 -1.524)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.0414 1.3716)
+					(end 0.635 1.1684)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.9398 -1.143)
+					(end 0.7366 -1.3462)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 0.6858 1.2446)
+					(end -0.9652 1.3462)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 0.7112 1.1176)
+					(end -1.0668 1.4732)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 0.7112 -1.3208)
+					(end -0.9398 -1.2192)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 0.7366 -1.4224)
+					(end -1.0414 -1.0668)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "+"
+					(at 0 2.794 0)
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+				(text "-"
+					(at 0 -2.286 0)
+					(effects
+						(font
+							(size 1.524 1.524)
+						)
+					)
+				)
+			)
+			(symbol "BAT_CON_1_1"
+				(pin passive line
+					(at -5.08 1.27 0)
+					(length 2.9972)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -1.27 0)
+					(length 2.9972)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Olimex_Rev_B:BL4054B-42TPRN(SOT23-5)"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "BL4054B-42TPRN(SOT23-5)"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "OLIMEX_IC-FP:SOT-23-5"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0.635 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Note" "PB-Free"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BL4054B-42TPRN(SOT23-5)_0_0"
+				(text "VCC=4.5V to 6.5V(at least a 1 μF)"
+					(at -4.953 0 900)
+					(effects
+						(font
+							(size 0.3048 0.3048)
+							(italic yes)
+						)
+					)
+				)
+				(text "VBAT final float voltage to 4.2V"
+					(at 0 3.937 0)
+					(effects
+						(font
+							(size 0.3048 0.3048)
+							(italic yes)
+						)
+					)
+				)
+				(text "R(PROG)=2 to 10kΩ"
+					(at 0 -3.683 0)
+					(effects
+						(font
+							(size 0.3048 0.3048)
+							(italic yes)
+						)
+					)
+				)
+				(text "Charge Current Up to 800mA"
+					(at 4.953 0 900)
+					(effects
+						(font
+							(size 0.3048 0.3048)
+							(italic yes)
+						)
+					)
+				)
+			)
+			(symbol "BL4054B-42TPRN(SOT23-5)_1_0"
+				(polyline
+					(pts
+						(xy -2.3368 1.7018) (xy -1.8796 1.7018)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.3368 1.6764) (xy -1.8796 1.6764)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.1336 2.5146) (xy -2.159 1.8288)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.1082 2.1336) (xy -2.1336 1.7272)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.0828 1.7272) (xy -2.0828 2.4638)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.0574 2.4892) (xy -1.905 2.4892)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.9304 1.8034) (xy -2.0066 1.8034)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 2.6162) (xy -2.3368 2.6162) (xy -2.3368 1.7272) (xy -2.3368 1.6764) (xy -2.032 1.6764)
+						(xy -2.032 1.778) (xy -2.2352 1.778) (xy -2.2606 2.54) (xy -1.9304 2.54) (xy -1.9304 2.5146) (xy -1.9304 2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.8796 2.6162) (xy -1.8796 2.5146)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.8796 1.7272) (xy -1.8796 1.8034)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 2.3114) (xy -1.8288 2.3114) (xy -1.8288 2.032) (xy -1.6764 2.032) (xy -1.7272 2.2352)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.778) (xy -1.3716 2.5654) (xy -1.4224 1.778) (xy -1.4478 2.5908) (xy -1.524 1.8288)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.2192 1.7018)
+					(end -1.6002 2.6416)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.8636 2.5654) (xy -0.6858 1.905)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.6858 1.8034) (xy -0.8128 1.8288) (xy -0.762 2.5146)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 2.5654) (xy -0.635 1.8034)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.5334 1.7018)
+					(end -0.9144 2.6416)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.0762 2.286) (xy 0.0254 1.8288)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.0508 2.2098) (xy -0.0254 2.5908)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.0508 1.8288) (xy -0.0762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.8288) (xy -0.1016 1.9812)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.0762 1.8034) (xy 0.1016 2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 0.2032 1.7018)
+					(end -0.1778 2.6416)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.5842 2.5146) (xy 0.5842 1.7018)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.7874 2.5654) (xy 0.762 1.8288) (xy 0.635 1.8542) (xy 0.6604 2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 0.889 1.7018)
+					(end 0.508 2.6416)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.3208 2.54) (xy 1.3208 1.8288) (xy 1.4732 1.8542) (xy 1.4478 2.4638)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.4224 2.5146) (xy 1.397 2.5654) (xy 1.4732 2.5654)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.4986 2.4638) (xy 1.4732 2.5654)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 1.6002 1.7018)
+					(end 1.2192 2.6416)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.6764 2.3114) (xy 1.8542 2.3114) (xy 1.8542 2.0066) (xy 1.651 2.0066) (xy 1.7526 2.1844)
+						(xy 1.7526 2.159)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.7018 2.1336) (xy 1.7018 2.2098)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.8542 2.6416) (xy 2.2352 2.6416) (xy 2.2352 1.7272) (xy 1.8542 1.7272) (xy 2.1336 1.7272)
+						(xy 2.1336 2.5908)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 1.778) (xy 1.8542 1.778)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.0574 2.5146) (xy 2.0574 1.8034)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.1082 2.5146) (xy 1.8542 2.5146)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "BATTERY"
+					(at 0.0508 -1.397 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(text "CHARGER"
+					(at 0.1016 -2.5654 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+			)
+			(symbol "BL4054B-42TPRN(SOT23-5)_1_1"
+				(polyline
+					(pts
+						(xy -5.715 6.35) (xy -5.715 -6.35) (xy 5.715 -6.35) (xy 5.715 6.35) (xy -5.715 6.35)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin open_collector line
+					(at 10.16 0 180)
+					(length 4.4958)
+					(name "CHRGb"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -10.16 -5.08 0)
+					(length 4.4958)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 10.16 5.08 180)
+					(length 4.4958)
+					(name "VBAT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -10.16 5.08 0)
+					(length 4.4958)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 10.16 -5.08 180)
+					(length 4.4958)
+					(name "PROG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "RF_Module:ESP32-S3-WROOM-1"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -5423,6 +5423,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+BATT"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+BATT"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+BATT\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power battery"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+BATT_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+BATT_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -6042,6 +6181,12 @@
 		(uuid "3e615daf-f1e6-49e8-99ae-c8c594ff4554")
 	)
 	(junction
+		(at 34.29 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "421445c9-c0c2-4991-991e-70f13e507809")
+	)
+	(junction
 		(at 157.48 -16.51)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6096,6 +6241,12 @@
 		(uuid "95056a44-4551-4d6f-b268-07d5dca32a98")
 	)
 	(junction
+		(at 34.29 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9a102c8b-76a5-4350-b7f9-44be2ee80a3c")
+	)
+	(junction
 		(at 115.57 177.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6132,6 +6283,12 @@
 		(uuid "c199b8e2-301e-40d9-aa33-04a695198a36")
 	)
 	(junction
+		(at 34.29 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c5b9e2dd-6578-4f72-b6ba-b01db79fab6d")
+	)
+	(junction
 		(at 152.4 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6148,6 +6305,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e6809c6b-c5d2-43a6-9717-a29a70f249b5")
+	)
+	(junction
+		(at 88.9 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8778776-5e3b-4b1f-affc-22fc8704114f")
 	)
 	(junction
 		(at 340.36 218.44)
@@ -6246,6 +6409,16 @@
 			(type default)
 		)
 		(uuid "07620c0d-7ada-4425-89a8-9052ce0bd5ac")
+	)
+	(wire
+		(pts
+			(xy 34.29 25.4) (xy 34.29 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0845dc0a-46b7-4236-a4b0-98b563ce564c")
 	)
 	(wire
 		(pts
@@ -6409,6 +6582,16 @@
 	)
 	(wire
 		(pts
+			(xy 34.29 73.66) (xy 34.29 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bd97ca3-0419-45d9-a5c5-483db837647a")
+	)
+	(wire
+		(pts
 			(xy 171.45 110.49) (xy 193.04 110.49)
 		)
 		(stroke
@@ -6426,6 +6609,16 @@
 			(type default)
 		)
 		(uuid "1e46b413-797b-483f-968e-6c92b15105e1")
+	)
+	(wire
+		(pts
+			(xy 67.31 68.58) (xy 73.66 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e9b543a-2f82-4c7e-8f28-ef98be393185")
 	)
 	(wire
 		(pts
@@ -6466,6 +6659,16 @@
 			(type default)
 		)
 		(uuid "20bfcbed-920f-40f1-962d-22bc2cdd6d10")
+	)
+	(wire
+		(pts
+			(xy 88.9 54.61) (xy 88.9 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "221f0ebc-c6e3-4cd1-a112-6587adce95f5")
 	)
 	(wire
 		(pts
@@ -7229,6 +7432,16 @@
 	)
 	(wire
 		(pts
+			(xy 34.29 53.34) (xy 34.29 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "654eb0b2-ebeb-4998-8b2a-d21ca7db62d7")
+	)
+	(wire
+		(pts
 			(xy 314.96 96.52) (xy 292.1 96.52)
 		)
 		(stroke
@@ -7439,6 +7652,16 @@
 	)
 	(wire
 		(pts
+			(xy 34.29 53.34) (xy 25.4 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7dca5e4a-10d6-47f7-bb44-1d6145f257cf")
+	)
+	(wire
+		(pts
 			(xy 115.57 180.34) (xy 128.27 180.34)
 		)
 		(stroke
@@ -7496,6 +7719,16 @@
 			(type default)
 		)
 		(uuid "838dcf32-f5fa-480d-ad13-8995f8fd3357")
+	)
+	(wire
+		(pts
+			(xy 25.4 72.39) (xy 25.4 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8446fab3-f8d6-48d0-a831-720e6bf5d696")
 	)
 	(wire
 		(pts
@@ -7559,7 +7792,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 162.56) (xy 68.58 162.56)
+			(xy 60.96 165.1) (xy 67.31 165.1)
 		)
 		(stroke
 			(width 0)
@@ -7729,6 +7962,26 @@
 	)
 	(wire
 		(pts
+			(xy 46.99 63.5) (xy 34.29 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cc17bf2-832f-42be-9286-8cd2981a6ad6")
+	)
+	(wire
+		(pts
+			(xy 95.25 71.12) (xy 88.9 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cd5ccd0-c2e1-4295-a2fe-83f0cef7d6b5")
+	)
+	(wire
+		(pts
 			(xy 314.96 86.36) (xy 292.1 86.36)
 		)
 		(stroke
@@ -7786,6 +8039,16 @@
 			(type default)
 		)
 		(uuid "a2c18123-4982-4586-be4d-be73f19a4706")
+	)
+	(wire
+		(pts
+			(xy 95.25 73.66) (xy 88.9 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2e465ea-e40a-45ba-bf05-495b32bb8140")
 	)
 	(wire
 		(pts
@@ -7989,6 +8252,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 53.34) (xy 73.66 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc60e58f-2f66-437f-8996-77d0272da78f")
+	)
+	(wire
+		(pts
 			(xy 130.81 246.38) (xy 156.21 246.38)
 		)
 		(stroke
@@ -8119,6 +8392,16 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 53.34) (xy 25.4 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbca20d4-956c-4da0-b075-876fd73b0e2b")
+	)
+	(wire
+		(pts
 			(xy 118.11 151.13) (xy 161.29 151.13)
 		)
 		(stroke
@@ -8199,6 +8482,16 @@
 	)
 	(wire
 		(pts
+			(xy 34.29 73.66) (xy 34.29 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3722afe-52e4-4b31-8821-73e741795433")
+	)
+	(wire
+		(pts
 			(xy 345.44 182.88) (xy 345.44 185.42)
 		)
 		(stroke
@@ -8249,7 +8542,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 162.56) (xy 91.44 162.56)
+			(xy 74.93 165.1) (xy 90.17 165.1)
 		)
 		(stroke
 			(width 0)
@@ -8276,6 +8569,16 @@
 			(type default)
 		)
 		(uuid "dbac21aa-346a-4358-a515-efe42c568791")
+	)
+	(wire
+		(pts
+			(xy 88.9 63.5) (xy 88.9 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc39a03e-cdfb-4e99-8f6b-0663c7a3c954")
 	)
 	(wire
 		(pts
@@ -8399,6 +8702,26 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 73.66) (xy 88.9 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7516bc5-84ee-4d30-8dbb-c727ba31e214")
+	)
+	(wire
+		(pts
+			(xy 67.31 63.5) (xy 88.9 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9290d72-da44-4fc9-b071-ec382150958f")
+	)
+	(wire
+		(pts
 			(xy 82.55 236.22) (xy 49.53 236.22)
 		)
 		(stroke
@@ -8459,6 +8782,16 @@
 	)
 	(wire
 		(pts
+			(xy 67.31 53.34) (xy 73.66 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1094676-26d8-492f-a4d8-170e43da108b")
+	)
+	(wire
+		(pts
 			(xy 157.48 171.45) (xy 161.29 171.45)
 		)
 		(stroke
@@ -8486,6 +8819,16 @@
 			(type default)
 		)
 		(uuid "f4643c5d-1752-4bcc-8342-d7ad752ad10f")
+	)
+	(wire
+		(pts
+			(xy 46.99 73.66) (xy 34.29 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5355a40-1d61-4f98-b72d-b1290594e750")
 	)
 	(wire
 		(pts
@@ -8566,6 +8909,16 @@
 			(type default)
 		)
 		(uuid "fdcd6ee1-72e3-456c-9f52-4c1243aa3aa2")
+	)
+	(wire
+		(pts
+			(xy 34.29 63.5) (xy 34.29 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe003940-6973-4060-a8a9-04c4d51eef39")
 	)
 	(image
 		(at 106.68 237.49)
@@ -12069,7 +12422,7 @@
 		(uuid "9238866a-3874-4fea-84aa-3449b8f51a0f")
 	)
 	(label "GPIO0\\BUT1"
-		(at 91.44 162.56 180)
+		(at 90.17 165.1 180)
 		(effects
 			(font
 				(size 1 1)
@@ -12516,6 +12869,85 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 25.4 68.58 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "015065fd-f9e0-43ba-bccc-6cbfd30ceaaa")
+		(property "Reference" "R1"
+			(at 23.114 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 27.686 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 27.178 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 25.4 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d1a15737-9198-46ac-9a7c-79daa7517d99")
+		)
+		(pin "1"
+			(uuid "011322a1-7303-44ea-a0fb-47d68f681f4a")
+		)
+		(instances
+			(project "esp32-s3-devkit-lipo-study"
+				(path "/31077dbc-7013-409c-99fe-cb409098a596"
+					(reference "R1")
+					(unit 1)
 				)
 			)
 		)
@@ -13138,6 +13570,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 34.29 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "24c842e1-effb-4538-93ac-6cad0bb2f76a")
+		(property "Reference" "C1"
+			(at 38.1 67.3099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22u"
+			(at 38.1 69.8499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.2552 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 34.29 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "da7cd2c7-9072-4b84-9b33-9f14708d4a4a")
+		)
+		(pin "1"
+			(uuid "ce6569bb-5271-4594-894f-8a555911aaad")
+		)
+		(instances
+			(project "esp32-s3-devkit-lipo-study"
+				(path "/31077dbc-7013-409c-99fe-cb409098a596"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Interface_USB:CH340X")
 		(at 91.44 124.46 0)
 		(unit 1)
@@ -13679,6 +14193,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 88.9 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "39d6e656-28df-45dd-a67a-fe46403da910")
+		(property "Reference" "#PWR09"
+			(at 88.9 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 88.9 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 88.9 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1069595c-72fd-4e61-9db6-00f3edc7eb4c")
+		)
+		(instances
+			(project "esp32-s3-devkit-lipo-study"
+				(path "/31077dbc-7013-409c-99fe-cb409098a596"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 220.98 173.99 0)
 		(unit 1)
@@ -14070,6 +14663,86 @@
 			(project "esp32-s3-devkit-lipo-study"
 				(path "/31077dbc-7013-409c-99fe-cb409098a596"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Olimex_Rev_B:BAT_CON")
+		(at 100.33 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "503bc3aa-53fa-495d-82e8-a69c216f8e2a")
+		(property "Reference" "BAT1"
+			(at 97.536 77.724 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "DW02S"
+			(at 96.774 67.056 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2954 1.2954)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Olimex_Rev_B:LIPO_BAT_VERTICAL_DW02S"
+			(at 100.33 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 100.33 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 100.33 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "02c277aa-0e1b-4e87-a348-4d54450310bc")
+		)
+		(pin "2"
+			(uuid "c330a2f8-de16-4ae2-a819-5b86e0f09f4e")
+		)
+		(instances
+			(project "esp32-s3-devkit-lipo-study"
+				(path "/31077dbc-7013-409c-99fe-cb409098a596"
+					(reference "BAT1")
 					(unit 1)
 				)
 			)
@@ -15595,6 +16268,85 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 63.5 53.34 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8516b17b-6927-4142-8381-52d6924e69ad")
+		(property "Reference" "R2"
+			(at 63.5 51.054 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.2k"
+			(at 63.5 55.626 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 55.118 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 63.5 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ed0aa1eb-16e2-4892-9791-00ebdbaa4e29")
+		)
+		(pin "1"
+			(uuid "4ab5d4d0-dc30-4d21-8242-bdeced5b85cb")
+		)
+		(instances
+			(project "esp32-s3-devkit-lipo-study"
+				(path "/31077dbc-7013-409c-99fe-cb409098a596"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 132.08 180.34 90)
 		(unit 1)
 		(body_style 1)
@@ -16201,6 +16953,171 @@
 		)
 	)
 	(symbol
+		(lib_id "Olimex_Rev_B:BL4054B-42TPRN(SOT23-5)")
+		(at 57.15 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9b149b72-b7fd-4206-98eb-9031a92c20a3")
+		(property "Reference" "U1"
+			(at 57.15 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "BL4054B-42TPRN(SOT23-5)"
+			(at 57.15 76.454 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 57.15 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/szlcsc/BL4054B-42TPRN_C83783.pdf"
+			(at 57.15 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 57.15 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b5d45792-b08d-45a0-bc23-5f176f68cab6")
+		)
+		(pin "2"
+			(uuid "70d98a54-ed1b-479b-abe6-70c47feaa015")
+		)
+		(pin "3"
+			(uuid "b86815b4-112b-4548-b6c1-a1e5bab454a0")
+		)
+		(pin "4"
+			(uuid "39cfbabd-fb39-4122-b1ec-1b6202cb13fc")
+		)
+		(pin "5"
+			(uuid "7fa19171-3a40-4748-8617-cdf8e9db2277")
+		)
+		(instances
+			(project "esp32-s3-devkit-lipo-study"
+				(path "/31077dbc-7013-409c-99fe-cb409098a596"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 34.29 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9b5441cd-fba5-45c3-bc03-87bec4d7f5e7")
+		(property "Reference" "#PWR010"
+			(at 34.29 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 34.29 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 34.29 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 34.29 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c3b0c02-0b7c-4eb5-88f1-ea5328ef550a")
+		)
+		(instances
+			(project "esp32-s3-devkit-lipo-study"
+				(path "/31077dbc-7013-409c-99fe-cb409098a596"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 274.32 236.22 0)
 		(unit 1)
@@ -16272,6 +17189,84 @@
 			(project "esp32-s3-devkit-lipo-study"
 				(path "/31077dbc-7013-409c-99fe-cb409098a596"
 					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+BATT")
+		(at 88.9 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a13e042f-aec5-4d03-859f-7e9fecbad44a")
+		(property "Reference" "#PWR08"
+			(at 88.9 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBAT"
+			(at 88.9 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+BATT\""
+			(at 88.9 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3fa7ed05-b0c8-4ab1-832e-6105fac7ff77")
+		)
+		(instances
+			(project "esp32-s3-devkit-lipo-study"
+				(path "/31077dbc-7013-409c-99fe-cb409098a596"
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -16424,6 +17419,85 @@
 			(project "esp32-s3-devkit-lipo-study"
 				(path "/31077dbc-7013-409c-99fe-cb409098a596"
 					(reference "#PWR0701")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 25.4 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b738cd16-ab9e-4791-a685-3bc016ba31b1")
+		(property "Reference" "#PWR011"
+			(at 25.4 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 25.4 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 25.4 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 25.4 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2e0f9964-c33f-430e-a31d-1b20e0811b77")
+		)
+		(instances
+			(project "esp32-s3-devkit-lipo-study"
+				(path "/31077dbc-7013-409c-99fe-cb409098a596"
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -17207,6 +18281,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 34.29 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c3ea5f8f-3c03-4f3a-95b4-8c57347e1f10")
+		(property "Reference" "#PWR012"
+			(at 34.29 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 34.29 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 34.29 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 34.29 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e4e484c8-77b4-426b-9593-435c527adf4c")
+		)
+		(instances
+			(project "esp32-s3-devkit-lipo-study"
+				(path "/31077dbc-7013-409c-99fe-cb409098a596"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "OLIMEX_OTHER:Fiducial")
 		(at 307.34 218.44 0)
 		(unit 1)
@@ -17670,7 +18823,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 62.23 162.56 0)
+		(at 60.96 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17680,7 +18833,7 @@
 		(dnp no)
 		(uuid "d9d2b4d7-6a10-4643-817b-cf1c92c57159")
 		(property "Reference" "#PWR0722"
-			(at 62.23 132.56 0)
+			(at 60.96 135.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17691,7 +18844,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 62.23 158.75 0)
+			(at 60.96 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17701,7 +18854,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 162.56 0)
+			(at 60.96 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17712,7 +18865,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 162.56 0)
+			(at 60.96 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17722,7 +18875,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 62.23 162.56 0)
+			(at 60.96 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17987,7 +19140,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 72.39 162.56 90)
+		(at 71.12 165.1 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17997,7 +19150,7 @@
 		(dnp yes)
 		(uuid "e7d52c7f-7326-4517-b741-aaef4fe185ec")
 		(property "Reference" "R27"
-			(at 72.39 160.02 90)
+			(at 71.12 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18007,7 +19160,7 @@
 			)
 		)
 		(property "Value" "NA"
-			(at 72.39 165.1 90)
+			(at 71.12 167.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18017,7 +19170,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 72.39 162.56 0)
+			(at 71.12 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18028,7 +19181,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 162.56 0)
+			(at 71.12 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18038,7 +19191,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 72.39 162.56 0)
+			(at 71.12 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18600,8 +19753,6 @@
 			)
 		)
 	)
-	(symbol (lib_id "Olimex_Rev_B:BL4054B-42TPRN(SOT23-5)") (at 57.15000 68.58000 0) (unit 1) (in_bom yes) (on_board yes) (uuid "9b149b72-b7fd-4206-98eb-9031a92c20a3") (property "Reference" "U1" (at 57.15000 76.83500 0) (effects (font (size 1.52400 1.52400)) ))(property "Value" "BL4054B-42TPRN(SOT23-5)" (at 54.61000 60.96000 0) (effects (font (size 1.27000 1.27000)) ))(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 57.15000 68.58000 0) (effects (font (size 1.27000 1.27000)) (hide yes)))(property "Datasheet" "https://datasheet.lcsc.com/szlcsc/BL4054B-42TPRN_C83783.pdf" (at 57.15000 68.58000 0) (effects (font (size 1.27000 1.27000)) (hide yes))) (pin "1" (uuid "b5d45792-b08d-45a0-bc23-5f176f68cab6"))(pin "2" (uuid "70d98a54-ed1b-479b-abe6-70c47feaa015"))(pin "3" (uuid "b86815b4-112b-4548-b6c1-a1e5bab454a0"))(pin "4" (uuid "39cfbabd-fb39-4122-b1ec-1b6202cb13fc"))(pin "5" (uuid "7fa19171-3a40-4748-8617-cdf8e9db2277")) (instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "U1") (unit 1)))))
-	(symbol (lib_id "Olimex_Rev_B:BAT_CON") (at 100.33000 72.39000 0) (unit 1) (in_bom yes) (on_board yes) (uuid "503bc3aa-53fa-495d-82e8-a69c216f8e2a") (property "Reference" "BAT1" (at 97.53600 77.72400 0) (effects (font (size 1.52400 1.52400)) (justify left)))(property "Value" "DW02S" (at 96.77400 67.05600 0) (effects (font (size 1.29540 1.29540)) (justify left)))(property "Footprint" "Olimex_Rev_B:LIPO_BAT_VERTICAL_DW02S" (at 100.33000 72.39000 0) (effects (font (size 1.27000 1.27000)) (hide yes)))(property "Datasheet" "" (at 100.33000 72.39000 0) (effects (font (size 1.27000 1.27000)) (hide yes))) (pin "1" (uuid "02c277aa-0e1b-4e87-a348-4d54450310bc"))(pin "2" (uuid "c330a2f8-de16-4ae2-a819-5b86e0f09f4e")) (instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "BAT1") (unit 1)))))
 	(sheet_instances
 		(path "/"
 			(page "1")
