@@ -5,6 +5,435 @@
 	(uuid "31077dbc-7013-409c-99fe-cb409098a596")
 	(paper "A3")
 	(lib_symbols
+	(symbol "Connector_Generic_MountingPin:Conn_01x10_MountingPin"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x10_MountingPin"
+			(at 1.27 -15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connectable mounting pin connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??-1MP*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x10_MountingPin_1_1"
+			(rectangle
+				(start -1.27 11.43)
+				(end 1.27 -13.97)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 10.287)
+				(end 0 10.033)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 7.747)
+				(end 0 7.493)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 5.207)
+				(end 0 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -7.493)
+				(end 0 -7.747)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -10.033)
+				(end 0 -10.287)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -12.573)
+				(end 0 -12.827)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.016 -14.732) (xy 1.016 -14.732)
+				)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(text "Mounting"
+				(at 0 -14.351 0)
+				(effects
+					(font
+						(size 0.381 0.381)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 10.16 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 7.62 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 5.08 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -7.62 0)
+				(length 3.81)
+				(name "Pin_8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -10.16 0)
+				(length 3.81)
+				(name "Pin_9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -12.7 0)
+				(length 3.81)
+				(name "Pin_10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -17.78 90)
+				(length 3.048)
+				(name "MountPin"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "MP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
 		(pin_names
 			(offset 1.016)
@@ -8398,6 +8827,40 @@
 (symbol (lib_id "power:GND") (at 359.41 222.25 0) (unit 1) (uuid "395eb1e0-38cc-48bd-9001-113c9253c0e7")(property "Reference" "#PWR0402" (at 359.41 192.25 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "GND" (at 359.41 226.06 0) (effects (font (size 1 1))))(property "Footprint" "" (at 359.41 222.25 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "#PWR0402") (unit 1)))))
 (symbol (lib_id "power:GND") (at 369.57 222.25 0) (unit 1) (uuid "ec54c9d7-cc42-4724-9824-15addbd41d26")(property "Reference" "#PWR0403" (at 369.57 192.25 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "GND" (at 369.57 226.06 0) (effects (font (size 1 1))))(property "Footprint" "" (at 369.57 222.25 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "#PWR0403") (unit 1)))))
 (symbol (lib_id "power:GND") (at 397.51 233.68 0) (unit 1) (uuid "c7b65e45-fb3c-4571-9b2d-5c2fe9e8963b")(property "Reference" "#PWR0404" (at 397.51 203.68 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "GND" (at 397.51 237.49 0) (effects (font (size 1 1))))(property "Footprint" "" (at 397.51 233.68 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "#PWR0404") (unit 1)))))
+(symbol (lib_id "Connector_Generic_MountingPin:Conn_01x10_MountingPin") (at 191.77 154.94 0) (unit 1) (uuid "950a909f-611a-45fd-ae6c-767d0c4525f7")(property "Reference" "pUEXT1" (at 201.93 152.4 0) (effects (font (size 1 1))))(property "Value" "BM10B-SRSS-TB" (at 201.93 154.4 0) (effects (font (size 1 1))))(property "Footprint" "Connector_JST:JST_SH_BM10B-SRSS-TB_1x10-1MP_P1.00mm_Vertical" (at 191.77 154.94 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "pUEXT1") (unit 1)))))
+(wire (pts (xy 154.9400 144.7800) (xy 186.6900 144.7800)) (stroke (width 0) (type default)) (uuid "f704d9a2-2c0e-45e9-bc15-2a5e763d4dcf"))
+(symbol (lib_id "power:+3.3V") (at 154.94 144.78 0) (unit 1) (uuid "93014d3a-58dd-4abb-8295-c72a9a728dc8")(property "Reference" "#PWR0500" (at 154.94 114.78 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "+3.3V" (at 154.94 140.97 0) (effects (font (size 1 1))))(property "Footprint" "" (at 154.94 144.78 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "#PWR0500") (unit 1)))))
+(wire (pts (xy 143.5100 147.3200) (xy 186.6900 147.3200)) (stroke (width 0) (type default)) (uuid "cbfbfc61-3931-400e-a116-2a0bd1cebb6e"))
+(symbol (lib_id "power:GND") (at 143.51 147.32 0) (unit 1) (uuid "68198818-8839-48c6-93a4-dad1b907b008")(property "Reference" "#PWR0501" (at 143.51 117.32 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "GND" (at 143.51 151.13 0) (effects (font (size 1 1))))(property "Footprint" "" (at 143.51 147.32 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "#PWR0501") (unit 1)))))
+(wire (pts (xy 154.9400 149.8600) (xy 186.6900 149.8600)) (stroke (width 0) (type default)) (uuid "e5ac6c29-7205-4e9f-9eb7-c830d2d1ee03"))
+(label "GPIO17\\U1TXD" (at 154.9400 149.8600 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "e8911174-cd5e-4902-ab42-92da2cdc6d0c"))
+(wire (pts (xy 154.9400 152.4000) (xy 186.6900 152.4000)) (stroke (width 0) (type default)) (uuid "b9f43b0f-e59e-42a9-827c-b0853a4bf356"))
+(label "GPIO18\\U1RXD" (at 154.9400 152.4000 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "6a288e7c-6b24-4e9b-8120-9f85fd09a2ad"))
+(wire (pts (xy 154.9400 154.9400) (xy 186.6900 154.9400)) (stroke (width 0) (type default)) (uuid "d3477a81-8191-4ace-a77b-602fa144bb30"))
+(label "GPIO47\\I2C_SCL" (at 154.9400 154.9400 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "0b3d32bb-e0bf-4cc7-bea9-652ba8c9bba6"))
+(wire (pts (xy 154.9400 157.4800) (xy 186.6900 157.4800)) (stroke (width 0) (type default)) (uuid "1fd081b5-d5ca-40d6-9407-e9ee29f0c5d6"))
+(label "GPIO48\\I2C_SDA" (at 154.9400 157.4800 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "50549d53-71a5-4b5d-909d-a988a261e7eb"))
+(wire (pts (xy 154.9400 160.0200) (xy 186.6900 160.0200)) (stroke (width 0) (type default)) (uuid "015592e8-72de-4260-8e89-115d1233e87d"))
+(label "GPIO13\\FSPIQ(SPI3_MISO)" (at 154.9400 160.0200 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "d3cb7db3-3a4e-4327-8fdf-c0a82da4b5e3"))
+(wire (pts (xy 154.9400 162.5600) (xy 186.6900 162.5600)) (stroke (width 0) (type default)) (uuid "e47117df-6a71-410f-aeee-c7b94aba16b4"))
+(label "GPIO11\\FSPID(SPI3_MOSI)" (at 154.9400 162.5600 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "955293cc-597f-4927-a689-ddd298757576"))
+(wire (pts (xy 154.9400 165.1000) (xy 186.6900 165.1000)) (stroke (width 0) (type default)) (uuid "faa3106f-4c0b-4059-b849-43219c82cda1"))
+(label "GPIO12\\FSPICLK(SPI3_CLK)" (at 154.9400 165.1000 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "3236f61f-f555-45b7-86b2-cc9dfdd73754"))
+(wire (pts (xy 154.9400 167.6400) (xy 186.6900 167.6400)) (stroke (width 0) (type default)) (uuid "85e47b09-bc9d-4f82-be70-c7cd1833c87e"))
+(label "GPIO10\\FSPICS0(SPI3_CS0)" (at 154.9400 167.6400 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "e67f7033-5489-4bfd-b9bb-ad44a17d951a"))
+(symbol (lib_id "power:GND") (at 191.77 172.72 0) (unit 1) (uuid "562201ca-c97b-46b5-957a-de6591e5598e")(property "Reference" "#PWR0502" (at 191.77 142.72 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "GND" (at 191.77 176.53 0) (effects (font (size 1 1))))(property "Footprint" "" (at 191.77 172.72 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "#PWR0502") (unit 1)))))
+(symbol (lib_id "Device:R") (at 157.48 170.18 90) (unit 1) (uuid "ff075dd3-7d66-48cd-a095-ae8926f5edbc")(property "Reference" "R19" (at 149.86 169.28 0) (effects (font (size 1 1))))(property "Value" "2.2k" (at 163.83 169.28 0) (effects (font (size 1 1))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 157.48 170.18 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "R19") (unit 1)))))
+(wire (pts (xy 140.9700 170.1800) (xy 153.6700 170.1800)) (stroke (width 0) (type default)) (uuid "00c16b9a-e4fb-42cb-9487-52ddc2cf4d23"))
+(wire (pts (xy 161.2900 170.1800) (xy 179.0700 170.1800)) (stroke (width 0) (type default)) (uuid "9094f0af-0e03-4dbe-b666-bc0dd5903b87"))
+(label "GPIO47\\I2C_SCL" (at 179.0700 170.1800 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "807ef0d4-9719-4f15-b41b-2edf71490cfc"))
+(symbol (lib_id "Device:R") (at 157.48 172.72 90) (unit 1) (uuid "dbd4cd89-e5c9-4e79-9496-ea872ccca338")(property "Reference" "R20" (at 149.86 171.82 0) (effects (font (size 1 1))))(property "Value" "2.2k" (at 163.83 171.82 0) (effects (font (size 1 1))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 157.48 172.72 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "R20") (unit 1)))))
+(wire (pts (xy 140.9700 172.7200) (xy 153.6700 172.7200)) (stroke (width 0) (type default)) (uuid "e7045376-cc18-4b25-8a32-c98f0be80f1b"))
+(wire (pts (xy 161.2900 172.7200) (xy 179.0700 172.7200)) (stroke (width 0) (type default)) (uuid "7e29d8fe-b151-4e3a-a48f-5c7a0ba697e3"))
+(label "GPIO48\\I2C_SDA" (at 179.0700 172.7200 0) (effects (font (size 1 1)) (justify left bottom)) (uuid "93a2c7a6-e8ff-4a09-8c92-675d8a34c4be"))
+(wire (pts (xy 140.9700 170.1800) (xy 140.9700 172.7200)) (stroke (width 0) (type default)) (uuid "23f18cad-9390-4a11-9b00-641dacc0e88c"))
+(junction (at 140.97 170.18) (diameter 0) (color 0 0 0 0) (uuid "c199b8e2-301e-40d9-aa33-04a695198a36"))
+(wire (pts (xy 140.9700 166.3700) (xy 140.9700 170.1800)) (stroke (width 0) (type default)) (uuid "7dafe2aa-f367-4e2e-a04d-d2acc3287451"))
+(symbol (lib_id "power:+3.3V") (at 140.97 166.37 0) (unit 1) (uuid "0828e2b2-a55e-48c7-b950-532d9dd2a9c6")(property "Reference" "#PWR0510" (at 140.97 136.37 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "+3.3V" (at 140.97 162.56 0) (effects (font (size 1 1))))(property "Footprint" "" (at 140.97 166.37 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "#PWR0510") (unit 1)))))
 (sheet_instances
 		(path "/"
 			(page "1")
