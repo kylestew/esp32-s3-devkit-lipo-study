@@ -1,7 +1,7 @@
 # Tasks
 
 ## Up next
-T-002 has completed both headers and the manual reset circuit. The manual boot control is complete. The automatic programming transistors are complete. The USB-to-serial bridge and its receptacle are complete. The native USB port is complete. The pUEXT connector and both pull-ups are complete. The status LED is complete. The battery and external power dividers are complete. The module supply capacitors are complete. The GPIO pull-ups are complete. U1 and BAT1 are placed. Capture FET1, D2 and R1 and wire the source-selection circuit next.
+T-002 has completed both headers and the manual reset circuit. The manual boot control is complete. The automatic programming transistors are complete. The USB-to-serial bridge and its receptacle are complete. The native USB port is complete. The pUEXT connector and both pull-ups are complete. The status LED is complete. The battery and external power dividers are complete. The module supply capacitors are complete. The GPIO pull-ups are complete. U1, BAT1 and FET1 are placed. Complete D2, R1 and the source-selection wiring next.
 
 ## All tasks
 

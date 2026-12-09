@@ -1,0 +1,5 @@
+# FET1 placement
+
+The checked schematic version is `cbaed5b-dirty-tree-b740150a7af3`. The WPM2015-3/TR uses the original Rev B symbol and the standard KiCad SOT-23 footprint. Its origin is (102.87, 48.26) mm. A scratch export with temporary pin labels verified pin 1 at (105.41, 41.91), pin 2 at (105.41, 53.34) and pin 3 at (100.33, 53.34) mm against the mirrored reference placement.
+
+All 68 prior pin groups were preserved in the saved netlist. FET1 adds three isolated pins. S-21 remains open. ERC reported 10 errors and 0 warnings on the incomplete sheet. The [snapshot](../../../visuals/snapshots/2026-12-09-cbaed5b-dirty-tree-b740150a7af3-sch-esp32-s3-devkit-lipo-study.svg) shows the placement. [manifest](../runs/2026-12-09-cbaed5b-dirty-tree-b740150a7af3-manifest-esp32-s3-devkit-lipo-study.json) [erc](../runs/2026-12-09-cbaed5b-dirty-tree-b740150a7af3-erc-esp32-s3-devkit-lipo-study.json) [netlist](../runs/2026-12-09-cbaed5b-dirty-tree-b740150a7af3-netlist-esp32-s3-devkit-lipo-study.xml)

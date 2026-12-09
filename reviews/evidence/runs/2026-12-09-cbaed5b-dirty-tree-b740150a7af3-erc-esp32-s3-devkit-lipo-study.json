@@ -1,0 +1,188 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-09T17:28:29",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.3",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/31077dbc-7013-409c-99fe-cb409098a596",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 4 [VCC, Power input, Line]",
+                            "pos": {
+                                "x": 0.4699,
+                                "y": 0.635
+                            },
+                            "uuid": "39cfbabd-fb39-4122-b1ec-1b6202cb13fc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 2 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 0.4699,
+                                "y": 0.7366
+                            },
+                            "uuid": "70d98a54-ed1b-479b-abe6-70c47feaa015"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol R2 Pin 1 [Passive, Line]",
+                            "pos": {
+                                "x": 0.5969,
+                                "y": 0.5334
+                            },
+                            "uuid": "4ab5d4d0-dc30-4d21-8242-bdeced5b85cb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 5 [PROG, Input, Line]",
+                            "pos": {
+                                "x": 0.6731,
+                                "y": 0.7366
+                            },
+                            "uuid": "7fa19171-3a40-4748-8617-cdf8e9db2277"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 5 [PROG, Input, Line]",
+                            "pos": {
+                                "x": 0.6731,
+                                "y": 0.7366
+                            },
+                            "uuid": "7fa19171-3a40-4748-8617-cdf8e9db2277"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR08 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 0.5461
+                            },
+                            "uuid": "3fa7ed05-b0c8-4ab1-832e-6105fac7ff77"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol FET1 Pin 3 [~, Passive, Line]",
+                            "pos": {
+                                "x": 1.0033,
+                                "y": 0.5334
+                            },
+                            "uuid": "8771d17b-e106-466f-9ee8-6a9bcebab3ba"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol FET1 Pin 1 [~, Input, Line]",
+                            "pos": {
+                                "x": 1.0541,
+                                "y": 0.4191
+                            },
+                            "uuid": "68b408d9-a0ba-4214-9a0a-ed0e6cc6989d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol FET1 Pin 1 [~, Input, Line]",
+                            "pos": {
+                                "x": 1.0541,
+                                "y": 0.4191
+                            },
+                            "uuid": "68b408d9-a0ba-4214-9a0a-ed0e6cc6989d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol FET1 Pin 2 [~, Passive, Line]",
+                            "pos": {
+                                "x": 1.0541,
+                                "y": 0.5334
+                            },
+                            "uuid": "0fa8a887-7b74-4330-b577-11c490d42ba4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                }
+            ]
+        }
+    ],
+    "source": "esp32-s3-devkit-lipo-study.kicad_sch"
+}
