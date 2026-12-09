@@ -1,7 +1,7 @@
 # Tasks
 
 ## Up next
-T-002 has completed both headers and the manual reset circuit. The manual boot control is complete. The automatic programming transistors are complete. Capture U3, C2, R12 and R24 next.
+T-002 has completed both headers and the manual reset circuit. The manual boot control is complete. The automatic programming transistors are complete. U3 is placed. The user will add C2, R12 and R24 and wire the bridge.
 
 ## All tasks
 
