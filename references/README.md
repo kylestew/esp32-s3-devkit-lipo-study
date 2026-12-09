@@ -11,3 +11,5 @@ Espressif describes the GPIO0 pull-up and the GPIO46 condition for entering down
 The [Nexperia BC817 series datasheet](https://assets.nexperia.com/documents/data-sheet/BC817_SER.pdf), table 3, confirms base, emitter and collector pin numbering for T1 and T2.
 
 For U3, section 5.3 of the [WCH CH340 datasheet](https://datasheet.lcsc.com/datasheet/pdf/e2f14e51aaa60c793f1f0cbc8a5d5faa.pdf#page=6) explains the 4.7 kΩ link between CH340X pins 5 and 6 for push-pull DTR mode.
+
+For FET1, see the [Will Semiconductor WPM2015 datasheet](https://xonstorage.z8.web.core.windows.net/pdf/willsemiconductor_wpm20153tr_apr22_xonlink.pdf). The package pin numbers are gate 1, source 2 and drain 3.
