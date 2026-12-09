@@ -16,3 +16,5 @@ The Rev B area outlines and headings are in place. The user will arrange existin
 T-002 now includes the four Rev B schematic fiducials and their footprint assignment.
 
 The reference board illustration beneath Extensions is in place.
+
+The [cleanup review](../reviews/evidence/checks/cleanup-review.md) confirmed that all remaining T-002 component references belong to the power section.

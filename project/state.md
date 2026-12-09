@@ -1,7 +1,6 @@
 # Current handoff
 
-The active schematic is design/esp32-s3-devkit-lipo-study.kicad_sch. Its checked version is `492bd31-dirty-tree-e29c150aea4d`.
-The [section outline check](../reviews/evidence/checks/section-outlines.md) records the ten Rev B area outlines and fourteen headings. All component and wire positions are preserved. The user plans to adjust the contents within the areas. The [fiducial check](../reviews/evidence/checks/fiducials.md) records FID1 through FID4 and the project libraries. All 65 captured nets match Rev B. S-21 remains open for two power errors and one VBAT warning.
-The next electrical step remains the [USB and battery source-selection guide](../visuals/explanations/2026-12-09-explain-source-selection.png). Q-001 through Q-003 track footprint work.
-
-The [Extensions image check](../reviews/evidence/checks/extensions-image.md) records the original red board illustration beneath the heading.
+The active schematic is design/esp32-s3-devkit-lipo-study.kicad_sch. Its reviewed version is `db26abb-dirty-tree-2ac175b41821`.
+The [cleanup review](../reviews/evidence/checks/cleanup-review.md) found that all 65 captured nets match Rev B and that all 16 missing references belong to power. Two ERC errors and one warning remain. S-01, S-06 and S-21 are open.
+The External Power Sense heading overlaps R8. The pUEXT pull-ups would benefit from more space.
+Q-001 through Q-003 track footprint work. The next capture step is the [USB and battery source-selection guide](../visuals/explanations/2026-12-09-explain-source-selection.png).
