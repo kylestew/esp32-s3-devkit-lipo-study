@@ -14,3 +14,5 @@ T-002 has completed both headers and the manual reset circuit. The manual boot c
 The Rev B area outlines and headings are in place. The user will arrange existing symbols within them.
 
 T-002 now includes the four Rev B schematic fiducials and their footprint assignment.
+
+The reference board illustration beneath Extensions is in place.

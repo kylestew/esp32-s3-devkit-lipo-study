@@ -1,0 +1,3 @@
+# Extensions board image
+
+Design version `492bd31-dirty-tree-e29c150aea4d`. The source is the embedded Rev B bitmap at 4200 by 9350 mil. The saved sheet adds that image at its source scale of 0.9. The [KiCad export](../../../visuals/snapshots/2026-12-09-492bd31-dirty-tree-e29c150aea4d-sch-esp32-s3-devkit-lipo-study.svg) contains the raster at the expected location. All 65 captured nets match Rev B. ERC reports two errors and one warning. [manifest](../runs/2026-12-09-492bd31-dirty-tree-e29c150aea4d-manifest-esp32-s3-devkit-lipo-study.json) [erc](../runs/2026-12-09-492bd31-dirty-tree-e29c150aea4d-erc-esp32-s3-devkit-lipo-study.json) [netlist](../runs/2026-12-09-492bd31-dirty-tree-e29c150aea4d-netlist-esp32-s3-devkit-lipo-study.xml)
