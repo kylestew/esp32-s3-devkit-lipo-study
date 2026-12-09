@@ -1,7 +1,7 @@
 # Tasks
 
 ## Up next
-T-002 has completed both headers and the manual reset circuit. The manual boot control is complete. The automatic programming transistors are complete. The USB-to-serial bridge and its receptacle are complete. The native USB port is complete. The pUEXT connector and both pull-ups are complete. Capture LED1 and R13 next.
+T-002 has completed both headers and the manual reset circuit. The manual boot control is complete. The automatic programming transistors are complete. The USB-to-serial bridge and its receptacle are complete. The native USB port is complete. The pUEXT connector and both pull-ups are complete. The status LED is complete. Capture R6 through R9 for battery and external power sensing next.
 
 ## All tasks
 

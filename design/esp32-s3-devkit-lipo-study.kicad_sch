@@ -5,6 +5,207 @@
 	(uuid "31077dbc-7013-409c-99fe-cb409098a596")
 	(paper "A3")
 	(lib_symbols
+	(symbol "Device:LED"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "LED diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LED_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "LED_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "Connector_Generic_MountingPin:Conn_01x10_MountingPin"
 		(pin_names
 			(offset 1.016)
@@ -8861,6 +9062,14 @@
 (junction (at 140.97 170.18) (diameter 0) (color 0 0 0 0) (uuid "c199b8e2-301e-40d9-aa33-04a695198a36"))
 (wire (pts (xy 140.9700 166.3700) (xy 140.9700 170.1800)) (stroke (width 0) (type default)) (uuid "7dafe2aa-f367-4e2e-a04d-d2acc3287451"))
 (symbol (lib_id "power:+3.3V") (at 140.97 166.37 0) (unit 1) (uuid "0828e2b2-a55e-48c7-b950-532d9dd2a9c6")(property "Reference" "#PWR0510" (at 140.97 136.37 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "+3.3V" (at 140.97 162.56 0) (effects (font (size 1 1))))(property "Footprint" "" (at 140.97 166.37 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "#PWR0510") (unit 1)))))
+(symbol (lib_id "Device:R") (at 254 170.18 90) (unit 1) (uuid "844a5207-d953-4391-89fe-407274818d30")(property "Reference" "R13" (at 254 165 0) (effects (font (size 1 1))))(property "Value" "2.2k" (at 254 167 0) (effects (font (size 1 1))))(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 254 170.18 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "R13") (unit 1)))))
+(symbol (lib_id "Device:LED") (at 273.05 170.18 180) (unit 1) (uuid "e4f2c057-b842-492d-83e8-d4a8e9858808")(property "Reference" "LED1" (at 273.05 164.7 0) (effects (font (size 1 1))))(property "Value" "Green" (at 273.05 166.7 0) (effects (font (size 1 1))))(property "Footprint" "LED_SMD:LED_0603_1608Metric" (at 273.05 170.18 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "LED1") (unit 1)))))
+(symbol (lib_id "power:+3.3V") (at 243.84 167.64 0) (unit 1) (uuid "403202f4-2afa-41ef-a444-70676a035426")(property "Reference" "#PWR0601" (at 243.84 137.64 0) (effects (font (size 1 1)) (hide yes)))(property "Value" "+3.3V" (at 243.84 163.83 0) (effects (font (size 1 1))))(property "Footprint" "" (at 243.84 167.64 0) (effects (font (size 1 1)) (hide yes)))(instances (project "esp32-s3-devkit-lipo-study" (path "/31077dbc-7013-409c-99fe-cb409098a596" (reference "#PWR0601") (unit 1)))))
+(wire (pts (xy 243.8400 167.6400) (xy 243.8400 170.1800)) (stroke (width 0) (type default)) (uuid "4fa27fd3-3827-4034-a4d5-6ca19ac5ff00"))
+(wire (pts (xy 243.8400 170.1800) (xy 250.1900 170.1800)) (stroke (width 0) (type default)) (uuid "2a6304a5-4c6d-495b-9ed2-28a69b2a8f7f"))
+(wire (pts (xy 257.8100 170.1800) (xy 269.2400 170.1800)) (stroke (width 0) (type default)) (uuid "fdcd6ee1-72e3-456c-9f52-4c1243aa3aa2"))
+(wire (pts (xy 276.8600 170.1800) (xy 290.8300 170.1800)) (stroke (width 0) (type default)) (uuid "3120d921-d184-481b-821e-7f33cc5ae837"))
+(label "GPIO38\\LED1" (at 290.8300 170.1800 180) (effects (font (size 1 1)) (justify right bottom)) (uuid "23b906c6-46e8-4d5a-8344-1b12eccc90ff"))
 (sheet_instances
 		(path "/"
 			(page "1")
