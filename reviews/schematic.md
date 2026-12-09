@@ -5,18 +5,18 @@ Statuses: `not checked` · `pass` · `issue` · `not applicable`.
 `findings.md`. `not applicable` needs a short reason.
 After any schematic change, reset affected rows to `not checked`.
 
-The latest partial review covers design version `db26abb-dirty-tree-2ac175b41821`.
+The latest capture review covers design version `2d901f9-dirty-tree-a2be53144308`.
 
 | # | Check | Status | Evidence / finding / reason |
 |---|---|---|---|
 | **Requirements and interfaces** | | | |
-| S-01 | Every required function in `../project/brief.md` maps to a block in the schematic | not checked | [Cleanup review](evidence/checks/cleanup-review.md). |
+| S-01 | Every required function in `../project/brief.md` maps to a block in the schematic | pass | [Final capture check](evidence/checks/complete-capture.md). |
 | S-02 | Block-to-block interfaces (signal names, levels, directions) are consistent across sheets | not checked | |
 | S-03 | External connections match the brief (connector types, pinouts) | not checked | |
 | **Component identity and pins** | | | |
 | S-04 | Each symbol's part number / value matches the intended component | not checked | |
 | S-05 | Pin assignments checked against datasheet (record in `../references/`) | not checked | |
-| S-06 | Symbol pin numbers match the chosen footprint's pad numbers | not checked | [Cleanup review](evidence/checks/cleanup-review.md). |
+| S-06 | Symbol pin numbers match the chosen footprint's pad numbers | pass | [Final capture check](evidence/checks/complete-capture.md). |
 | **Power and decoupling** | | | |
 | S-07 | All power pins connected to the correct rail; no floating VCC/GND | not checked | |
 | S-08 | Decoupling per datasheet recommendation on every IC | not checked | [U4 capacitor check](evidence/checks/module-caps.md). |
@@ -38,7 +38,7 @@ The latest partial review covers design version `db26abb-dirty-tree-2ac175b41821
 | S-19 | No placeholder values (`?`, `TBD`, `R`, `C`) remain | not checked | |
 | S-20 | Every value traceable to a calculation, datasheet, or decision `D-###` | not checked | |
 | **Electrical rule check** | | | |
-| S-21 | ERC run on current version; all errors resolved; warnings reviewed and justified | not checked | [FET1 placement](evidence/checks/fet1-placement.md). |
+| S-21 | ERC run on current version; all errors resolved; warnings reviewed and justified | pass | [Final capture check](evidence/checks/complete-capture.md). |
 | **Simulation and calculations** | | | |
 | S-22 | Hand calculations recorded for key values (see `../simulations/` or evidence) | not checked | |
 | S-23 | SPICE simulation of critical blocks, with limitations stated | not checked | |

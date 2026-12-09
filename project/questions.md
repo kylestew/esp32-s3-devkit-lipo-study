@@ -7,3 +7,5 @@ Q-002. USB-UART1 uses shell pad 0 on the Olimex board and pin SH on the stock Ki
 Q-003. Verify the DW02S connector footprint against the embedded Rev B BAT1 pads before assigning it. The reference connects BAT1 pin 1 to VBAT and pin 2 to ground.
 
 Q-003 is resolved. BAT1 uses a project copy of the footprint from the pinned Rev B board. See the [placement check](../reviews/evidence/checks/charger-placement.md).
+
+Q-001 and Q-002 are resolved. The project uses the original switch and USB-C pad geometry from the reference board, with USB shell pads numbered SH to match the symbol. See the [final footprint comparison](../reviews/evidence/checks/complete-capture.md).

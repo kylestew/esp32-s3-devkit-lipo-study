@@ -1,0 +1,217 @@
+(footprint "YTS-A016-X"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 3.556 1.143 90)
+		(layer "F.SilkS")
+		(uuid "3b1bbb8e-db3b-46ef-9584-f61d5349c14f")
+		(effects
+			(font
+				(size 0.762 0.762)
+				(thickness 0.1905)
+			)
+		)
+	)
+	(property "Value" "YTS-A016-X"
+		(at 0 3.175 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "94234c68-afca-4f87-9c49-1fbea7425d30")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c6afd583-8bce-4eba-8250-c935133f5f8e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1982f2d6-a433-4737-a53b-3e846082c126")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.1 -1.7)
+		(end -2.1 -1.6)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3f66a78f-5777-4f08-9087-a2fb99834b89")
+	)
+	(fp_line
+		(start -2.1 -1.7)
+		(end 2.1 -1.7)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b5e8773b-1a94-4f00-a8d5-e776a2ea9634")
+	)
+	(fp_line
+		(start -2.1 0.5)
+		(end -2.1 -0.5)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d20f011d-fda1-4051-8778-b0beda905007")
+	)
+	(fp_line
+		(start -2.1 1.6)
+		(end -2.1 1.7)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8248222b-4afc-43d7-84dd-c55be35a57cc")
+	)
+	(fp_line
+		(start -2.1 1.7)
+		(end 2.1 1.7)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c9f2110e-48a2-435f-ab2c-e7f1ce379c07")
+	)
+	(fp_line
+		(start 2.1 -1.7)
+		(end 2.1 -1.6)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "35b5d9e7-08d1-498e-9a38-609313576c8f")
+	)
+	(fp_line
+		(start 2.1 0.5)
+		(end 2.1 -0.5)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ebbb03c-fdaf-43cb-b006-3168cb488c42")
+	)
+	(fp_line
+		(start 2.1 1.7)
+		(end 2.1 1.6)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "04ccb5eb-3640-4c7c-a5cb-652b6f46e685")
+	)
+	(fp_line
+		(start -2.1 -1.7)
+		(end 2.1 -1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "77573e33-5808-4ee6-8e60-fb184a1a2c06")
+	)
+	(fp_line
+		(start -2.1 1.7)
+		(end -2.1 -1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "55c0d5d8-ad4a-47c7-be29-bd36b55fd674")
+	)
+	(fp_line
+		(start 2.1 -1.7)
+		(end 2.1 1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "806427d6-8b99-478d-91fa-5b60dc85483a")
+	)
+	(fp_line
+		(start 2.1 1.7)
+		(end -2.1 1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2c0533bf-0567-4efa-9e35-0970555f41e0")
+	)
+	(pad "1" smd rect
+		(at -2.075 -1.075)
+		(size 1.05 0.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0508)
+		(solder_paste_margin 0.127)
+		(uuid "83e3cc3f-bcec-4a5e-bedd-69f57b777a6a")
+	)
+	(pad "1" smd rect
+		(at 2.075 -1.075)
+		(size 1.05 0.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0508)
+		(solder_paste_margin 0.127)
+		(uuid "30f13b52-91c1-421a-b806-3228cf8e39a9")
+	)
+	(pad "2" smd rect
+		(at -2.075 1.075)
+		(size 1.05 0.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0508)
+		(solder_paste_margin 0.127)
+		(uuid "d89ae5a4-3b38-40e1-9cd1-f9c855b9154e")
+	)
+	(pad "2" smd rect
+		(at 2.075 1.075)
+		(size 1.05 0.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0508)
+		(solder_paste_margin 0.127)
+		(uuid "e2e811fc-5526-4e5d-8a56-e1565ba96a7e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../references/olimex/HARDWARE/ESP32-S3-DevKit-LiPo_Rev_B/3d/YTS-A016-X(SKRPABE010).stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
+)

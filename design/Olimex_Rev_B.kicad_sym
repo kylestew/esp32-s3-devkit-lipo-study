@@ -1210,4 +1210,574 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "L_CD32"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "L"
+			(at -1.27 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L_CD32"
+			(at -1.27 -1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.27 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -1.27 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "L_CD32_0_1"
+			(arc
+				(start -3.81 0)
+				(mid -2.54 1.27)
+				(end -1.27 0)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -1.27 0)
+				(mid 0 1.27)
+				(end 1.27 0)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 1.27 0)
+				(mid 2.54 1.27)
+				(end 3.81 0)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "L_CD32_1_1"
+			(pin passive line
+				(at -5.08 0 0)
+				(length 1.27)
+				(name "1"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 1.27)
+				(name "2"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "SY8089AAAC"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -1.27 5.715 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SY8089AAAC"
+			(at -10.16 -6.985 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "OLIMEX_Regulators-FP:SOT-23-5"
+			(at 0 -8.255 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0.762 1.016 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "PB-Free"
+			(at 0 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "*SOT23-5*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SY8089AAAC_0_0"
+			(polyline
+				(pts
+					(xy -5.08 1.778) (xy -1.016 1.778) (xy -1.016 0.254) (xy -1.016 -1.651) (xy -5.08 -1.651)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.016 -1.651)
+				(end 1.651 -3.302)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.016 -1.651) (xy -1.016 -3.302) (xy -5.08 -3.302)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.635 5.08) (xy 0.635 4.191) (xy 0.635 2.794) (xy -1.016 2.794) (xy -1.016 1.016) (xy -1.016 -1.651)
+					(xy 5.08 -1.651)
+				)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(text "Do not float."
+				(at -3.2512 0.8382 0)
+				(effects
+					(font
+						(size 0.2032 0.2032)
+					)
+				)
+			)
+			(text "V(ENH)=1.5V"
+				(at -3.175 -0.762 0)
+				(effects
+					(font
+						(size 0.254 0.254)
+						(bold yes)
+					)
+				)
+			)
+			(text "V(ENL)=0.4V"
+				(at -3.175 -1.27 0)
+				(effects
+					(font
+						(size 0.254 0.254)
+						(bold yes)
+					)
+				)
+			)
+			(text "Pull high to turn on."
+				(at -3.0226 1.143 0)
+				(effects
+					(font
+						(size 0.1778 0.1778)
+						(bold yes)
+					)
+				)
+			)
+			(text "Enable control."
+				(at -2.9972 1.4732 0)
+				(effects
+					(font
+						(size 0.254 0.254)
+						(bold yes)
+					)
+				)
+			)
+			(text "Vin=2.7-5.5V"
+				(at -2.286 4.445 0)
+				(effects
+					(font
+						(size 0.4572 0.4572)
+						(bold yes)
+					)
+				)
+			)
+			(text "Cin=22uF/6.3V/X5R"
+				(at -2.286 3.683 0)
+				(effects
+					(font
+						(size 0.3048 0.3048)
+						(bold yes)
+					)
+				)
+			)
+			(text "Feedback Reference Voltage, V(REF)=0.6V"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 0.3048 0.3048)
+						(bold yes)
+					)
+				)
+			)
+			(text "FB Input Current, I(FB)=50nA(max)"
+				(at 0 -4.445 0)
+				(effects
+					(font
+						(size 0.3048 0.3048)
+						(bold yes)
+					)
+				)
+			)
+			(text "Part Number:"
+				(at 0.381 -2.032 0)
+				(effects
+					(font
+						(size 0.2286 0.2286)
+						(italic yes)
+					)
+				)
+			)
+			(text "SY8089AAC"
+				(at 0.381 -2.4638 0)
+				(effects
+					(font
+						(size 0.254 0.254)
+						(italic yes)
+					)
+				)
+			)
+			(text "SY8089AAAC"
+				(at 0.381 -2.921 0)
+				(effects
+					(font
+						(size 0.254 0.254)
+						(italic yes)
+					)
+				)
+			)
+			(text "2A continuous, 3A peak"
+				(at 1.905 1.651 0)
+				(effects
+					(font
+						(size 0.3048 0.3048)
+						(bold yes)
+					)
+				)
+			)
+			(text "load current capability!"
+				(at 1.905 1.016 0)
+				(effects
+					(font
+						(size 0.3048 0.3048)
+						(bold yes)
+					)
+				)
+			)
+			(text "Quiescent Current I(Q)=55uA"
+				(at 2.0066 0.381 0)
+				(effects
+					(font
+						(size 0.254 0.254)
+						(bold yes)
+					)
+				)
+			)
+			(text "Shutdown Current I(SHDN)=0.1-1uA"
+				(at 2.032 -0.254 0)
+				(effects
+					(font
+						(size 0.2032 0.2032)
+						(bold yes)
+					)
+				)
+			)
+			(text "Recommended:"
+				(at 2.032 -0.762 0)
+				(effects
+					(font
+						(size 0.3048 0.3048)
+						(bold yes)
+					)
+				)
+			)
+			(text "Cout=2x22uF/6.3V/X5R"
+				(at 2.032 -1.27 0)
+				(effects
+					(font
+						(size 0.3048 0.3048)
+						(bold yes)
+					)
+				)
+			)
+			(text "Lx=2.2uH"
+				(at 2.794 4.445 0)
+				(effects
+					(font
+						(size 0.4572 0.4572)
+						(bold yes)
+					)
+				)
+			)
+			(text "DCR<50mR"
+				(at 2.921 3.683 0)
+				(effects
+					(font
+						(size 0.4572 0.4572)
+					)
+				)
+			)
+			(text "Vout=0.6*(1+Ra/Rb)"
+				(at 3.302 -3.302 0)
+				(effects
+					(font
+						(size 0.1778 0.1778)
+						(italic yes)
+					)
+				)
+			)
+		)
+		(symbol "SY8089AAAC_0_1"
+			(rectangle
+				(start -5.08 5.08)
+				(end 5.08 -5.08)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "SY8089AAAC_1_1"
+			(pin input line
+				(at -7.62 0 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 7.62 2.54 180)
+				(length 2.54)
+				(name "LX"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "IN"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 7.62 -2.54 180)
+				(length 2.54)
+				(name "FB"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 )

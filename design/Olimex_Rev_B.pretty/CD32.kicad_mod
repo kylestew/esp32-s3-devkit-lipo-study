@@ -1,0 +1,155 @@
+(footprint "CD32"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "ROTATED COUNTERCLOCKWISE 90")
+	(tags "ROTATED COUNTERCLOCKWISE 90")
+	(property "Reference" "REF**"
+		(at 1.651 -2.286 180)
+		(layer "F.SilkS")
+		(uuid "55073ef1-80a1-4e79-a7d3-609bbb6e5454")
+		(effects
+			(font
+				(size 0.762 0.762)
+				(thickness 0.1905)
+			)
+		)
+	)
+	(property "Value" "2.2uH/1.5A/DCR=72mR/20%/3.00x3.00x1.50mm/CD32(NR3015T2R2M)"
+		(at 0 3.175 0)
+		(layer "F.Fab")
+		(uuid "7119643f-b339-4bd8-a29e-291b6a86bb3c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "20d7377c-2c53-4a6b-85bb-447fcfade58c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bc6e954c-fddf-4555-9ce1-8273ea54870b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.2 -1.5)
+		(end 0.2 -1.5)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5233027e-f5b0-497a-b213-6a8236d5261d")
+	)
+	(fp_line
+		(start -0.2 1.5)
+		(end 0.2 1.5)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "def8d3ab-2bda-4e8a-b658-84ce3afc56b5")
+	)
+	(fp_line
+		(start -0.15 -0.75)
+		(end -0.15 -1.1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e7a783e0-9440-463e-8eda-2d2af41c3c31")
+	)
+	(fp_line
+		(start -0.15 0.75)
+		(end -0.15 1.1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bcb4840e-2b43-4938-be0b-a23d2877562e")
+	)
+	(fp_arc
+		(start -0.1 -0.75)
+		(mid 0.15 -0.5)
+		(end -0.1 -0.25)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dd9db730-c2dd-47a9-a7cb-a1252641026f")
+	)
+	(fp_arc
+		(start -0.1 -0.25)
+		(mid 0.15 0)
+		(end -0.1 0.25)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f77ff386-186a-453c-90e2-bef075eb0186")
+	)
+	(fp_arc
+		(start -0.1 0.25)
+		(mid 0.15 0.5)
+		(end -0.1 0.75)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f37d9858-ce7c-4801-828b-30fdc17cb5dc")
+	)
+	(pad "1" smd rect
+		(at -1.2 0 180)
+		(size 1.6 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0508)
+		(clearance 0.0508)
+		(uuid "d2a7b44f-e149-4471-bdd8-366fbe2863c6")
+	)
+	(pad "2" smd rect
+		(at 1.2 0 180)
+		(size 1.6 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.0508)
+		(clearance 0.0508)
+		(uuid "60cacb46-e0d4-4650-9700-d4fb8b3b78cc")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../references/olimex/HARDWARE/ESP32-S3-DevKit-LiPo_Rev_B/3d/L-CD32_shielded.step"
+		(offset
+			(xyz 0 0 0.65)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
+)
